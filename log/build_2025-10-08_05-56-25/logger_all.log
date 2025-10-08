@@ -1,0 +1,420 @@
+[2.897s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[2.897s] DEBUG:colcon:Parsed command line arguments: Namespace(ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f9390b240>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=4, paths=None, symlink_install=True, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f9390b240>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f93839b70>)
+[3.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[3.088s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[3.088s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[3.088s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[3.089s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[3.090s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[3.090s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/jetbot/ece417/ws'
+[3.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[3.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[3.091s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[3.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[3.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[3.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[3.092s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[3.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[3.093s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[3.264s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[3.265s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[3.265s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[3.265s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[3.265s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[3.266s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[3.267s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[3.267s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[3.269s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[3.269s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[3.269s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[3.270s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[3.271s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[3.271s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[3.271s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[3.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[3.272s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[3.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[3.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[3.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[3.273s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[3.274s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[3.274s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[3.274s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[3.274s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[3.275s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[3.275s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[3.275s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[3.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extensions ['ignore', 'ignore_ament_install']
+[3.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extension 'ignore'
+[3.276s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extension 'ignore_ament_install'
+[3.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extensions ['colcon_pkg']
+[3.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extension 'colcon_pkg'
+[3.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extensions ['colcon_meta']
+[3.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extension 'colcon_meta'
+[3.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extensions ['ros']
+[3.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/gscam) by extension 'ros'
+[3.296s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gscam' with type 'ros.ament_cmake' and name 'gscam'
+[3.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extensions ['ignore', 'ignore_ament_install']
+[3.297s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extension 'ignore'
+[3.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extension 'ignore_ament_install'
+[3.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extensions ['colcon_pkg']
+[3.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extension 'colcon_pkg'
+[3.298s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extensions ['colcon_meta']
+[3.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extension 'colcon_meta'
+[3.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extensions ['ros']
+[3.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/jetbot_ros) by extension 'ros'
+[3.301s] DEBUG:colcon.colcon_core.package_identification:Package 'src/jetbot_ros' with type 'ros.ament_python' and name 'jetbot_ros'
+[3.302s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[3.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ignore'
+[3.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ignore_ament_install'
+[3.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['colcon_pkg']
+[3.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'colcon_pkg'
+[3.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['colcon_meta']
+[3.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'colcon_meta'
+[3.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extensions ['ros']
+[3.304s] Level 1:colcon.colcon_core.package_identification:_identify(src/py_pubsub) by extension 'ros'
+[3.307s] DEBUG:colcon.colcon_core.package_identification:Package 'src/py_pubsub' with type 'ros.ament_python' and name 'py_pubsub'
+[3.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extensions ['ignore', 'ignore_ament_install']
+[3.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extension 'ignore'
+[3.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extension 'ignore_ament_install'
+[3.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extensions ['colcon_pkg']
+[3.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extension 'colcon_pkg'
+[3.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extensions ['colcon_meta']
+[3.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extension 'colcon_meta'
+[3.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extensions ['ros']
+[3.309s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extension 'ros'
+[3.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extensions ['cmake', 'python']
+[3.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extension 'cmake'
+[3.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extension 'python'
+[3.310s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extensions ['python_setup_py']
+[3.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv) by extension 'python_setup_py'
+[3.311s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extensions ['ignore', 'ignore_ament_install']
+[3.312s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extension 'ignore'
+[3.312s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extension 'ignore_ament_install'
+[3.312s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extensions ['colcon_pkg']
+[3.312s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extension 'colcon_pkg'
+[3.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extensions ['colcon_meta']
+[3.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extension 'colcon_meta'
+[3.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extensions ['ros']
+[3.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv) by extension 'ros'
+[3.318s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_aruco_opencv/aruco_opencv' with type 'ros.ament_cmake' and name 'aruco_opencv'
+[3.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extensions ['ignore', 'ignore_ament_install']
+[3.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extension 'ignore'
+[3.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extension 'ignore_ament_install'
+[3.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extensions ['colcon_pkg']
+[3.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extension 'colcon_pkg'
+[3.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extensions ['colcon_meta']
+[3.320s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extension 'colcon_meta'
+[3.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extensions ['ros']
+[3.321s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_aruco_opencv/aruco_opencv_msgs) by extension 'ros'
+[3.325s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_aruco_opencv/aruco_opencv_msgs' with type 'ros.ament_cmake' and name 'aruco_opencv_msgs'
+[3.325s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[3.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[3.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[3.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[3.326s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[3.541s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'cmake_args' from command line to 'None'
+[3.541s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'cmake_target' from command line to 'None'
+[3.541s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.542s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[3.542s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[3.542s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[3.542s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[3.542s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[3.542s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.543s] DEBUG:colcon.colcon_core.verb:Building package 'aruco_opencv_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetbot/ece417/ws/build/aruco_opencv_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetbot/ece417/ws/install/aruco_opencv_msgs', 'merge_install': False, 'path': '/home/jetbot/ece417/ws/src/ros_aruco_opencv/aruco_opencv_msgs', 'symlink_install': True, 'test_result_base': None}
+[3.560s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'cmake_args' from command line to 'None'
+[3.560s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'cmake_target' from command line to 'None'
+[3.560s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.561s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'cmake_clean_cache' from command line to 'False'
+[3.561s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'cmake_clean_first' from command line to 'False'
+[3.561s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'cmake_force_configure' from command line to 'False'
+[3.561s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'ament_cmake_args' from command line to 'None'
+[3.561s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'catkin_cmake_args' from command line to 'None'
+[3.561s] Level 5:colcon.colcon_core.verb:set package 'gscam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.562s] DEBUG:colcon.colcon_core.verb:Building package 'gscam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetbot/ece417/ws/build/gscam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetbot/ece417/ws/install/gscam', 'merge_install': False, 'path': '/home/jetbot/ece417/ws/src/gscam', 'symlink_install': True, 'test_result_base': None}
+[3.579s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'cmake_args' from command line to 'None'
+[3.579s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'cmake_target' from command line to 'None'
+[3.579s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.579s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[3.580s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'cmake_clean_first' from command line to 'False'
+[3.580s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'cmake_force_configure' from command line to 'False'
+[3.580s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'ament_cmake_args' from command line to 'None'
+[3.580s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[3.580s] Level 5:colcon.colcon_core.verb:set package 'jetbot_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.580s] DEBUG:colcon.colcon_core.verb:Building package 'jetbot_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetbot/ece417/ws/build/jetbot_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetbot/ece417/ws/install/jetbot_ros', 'merge_install': False, 'path': '/home/jetbot/ece417/ws/src/jetbot_ros', 'symlink_install': True, 'test_result_base': None}
+[3.598s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_args' from command line to 'None'
+[3.598s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_target' from command line to 'None'
+[3.598s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.598s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[3.599s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[3.599s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[3.599s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[3.599s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[3.599s] Level 5:colcon.colcon_core.verb:set package 'py_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.599s] DEBUG:colcon.colcon_core.verb:Building package 'py_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetbot/ece417/ws/build/py_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetbot/ece417/ws/install/py_pubsub', 'merge_install': False, 'path': '/home/jetbot/ece417/ws/src/py_pubsub', 'symlink_install': True, 'test_result_base': None}
+[3.617s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'cmake_args' from command line to 'None'
+[3.617s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'cmake_target' from command line to 'None'
+[3.617s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.617s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'cmake_clean_cache' from command line to 'False'
+[3.617s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'cmake_clean_first' from command line to 'False'
+[3.618s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'cmake_force_configure' from command line to 'False'
+[3.618s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'ament_cmake_args' from command line to 'None'
+[3.618s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'catkin_cmake_args' from command line to 'None'
+[3.618s] Level 5:colcon.colcon_core.verb:set package 'aruco_opencv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.618s] DEBUG:colcon.colcon_core.verb:Building package 'aruco_opencv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetbot/ece417/ws/build/aruco_opencv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetbot/ece417/ws/install/aruco_opencv', 'merge_install': False, 'path': '/home/jetbot/ece417/ws/src/ros_aruco_opencv/aruco_opencv', 'symlink_install': True, 'test_result_base': None}
+[3.633s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.715s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.717s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetbot/ece417/ws/src/ros_aruco_opencv/aruco_opencv_msgs' with build type 'ament_cmake'
+[3.717s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetbot/ece417/ws/src/ros_aruco_opencv/aruco_opencv_msgs'
+[3.770s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.772s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.772s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.861s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetbot/ece417/ws/src/gscam' with build type 'ament_cmake'
+[3.862s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetbot/ece417/ws/src/gscam'
+[3.900s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.901s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.986s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jetbot/ece417/ws/src/jetbot_ros' with build type 'ament_python'
+[3.987s] Level 1:colcon.colcon_core.shell:create_environment_hook('jetbot_ros', 'ament_prefix_path')
+[4.026s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/hook/ament_prefix_path.ps1'
+[4.030s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/hook/ament_prefix_path.dsv'
+[4.033s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/hook/ament_prefix_path.sh'
+[4.072s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.072s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.161s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/jetbot/ece417/ws/src/py_pubsub' with build type 'ament_python'
+[4.167s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_pubsub', 'ament_prefix_path')
+[4.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.ps1'
+[4.212s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.dsv'
+[4.214s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/hook/ament_prefix_path.sh'
+[4.253s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.254s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.358s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetbot/ece417/ws/build/aruco_opencv_msgs': /usr/local/bin/cmake --build /home/jetbot/ece417/ws/build/aruco_opencv_msgs -- -j4 -l4
+[4.383s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetbot/ece417/ws/build/gscam': /usr/local/bin/cmake --build /home/jetbot/ece417/ws/build/gscam -- -j4 -l4
+[6.175s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetbot/ece417/ws/src/jetbot_ros'
+[6.214s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.214s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.966s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/jetbot/ece417/ws/src/py_pubsub'
+[8.010s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.011s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.151s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetbot/ece417/ws/build/aruco_opencv_msgs' returned '0': /usr/local/bin/cmake --build /home/jetbot/ece417/ws/build/aruco_opencv_msgs -- -j4 -l4
+[8.154s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetbot/ece417/ws/build/gscam' returned '0': /usr/local/bin/cmake --build /home/jetbot/ece417/ws/build/gscam -- -j4 -l4
+[8.671s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetbot/ece417/ws/build/gscam': /usr/local/bin/cmake --install /home/jetbot/ece417/ws/build/gscam
+[8.764s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetbot/ece417/ws/build/aruco_opencv_msgs': /usr/local/bin/cmake --install /home/jetbot/ece417/ws/build/aruco_opencv_msgs
+[8.937s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gscam)
+[8.950s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetbot/ece417/ws/build/gscam' returned '0': /usr/local/bin/cmake --install /home/jetbot/ece417/ws/build/gscam
+[9.096s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam' for CMake module files
+[9.103s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam' for CMake config files
+[9.105s] Level 1:colcon.colcon_core.shell:create_environment_hook('gscam', 'cmake_prefix_path')
+[9.146s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/cmake_prefix_path.ps1'
+[9.149s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/cmake_prefix_path.dsv'
+[9.150s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/cmake_prefix_path.sh'
+[9.155s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/lib'
+[9.155s] Level 1:colcon.colcon_core.shell:create_environment_hook('gscam', 'ld_library_path_lib')
+[9.197s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/ld_library_path_lib.ps1'
+[9.202s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/ld_library_path_lib.dsv'
+[9.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/ld_library_path_lib.sh'
+[9.208s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/bin'
+[9.208s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/lib/pkgconfig/gscam.pc'
+[9.209s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/lib/python3.6/site-packages'
+[9.210s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/bin'
+[9.270s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.ps1'
+[9.275s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.dsv'
+[9.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.sh'
+[9.283s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.bash'
+[9.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.zsh'
+[9.292s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetbot/ece417/ws/install/gscam/share/colcon-core/packages/gscam)
+[9.308s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aruco_opencv_msgs)
+[9.310s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetbot/ece417/ws/build/aruco_opencv_msgs' returned '0': /usr/local/bin/cmake --install /home/jetbot/ece417/ws/build/aruco_opencv_msgs
+[9.372s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs' for CMake module files
+[9.377s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs' for CMake config files
+[9.380s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv_msgs', 'cmake_prefix_path')
+[9.424s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/cmake_prefix_path.ps1'
+[9.428s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/cmake_prefix_path.dsv'
+[9.430s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/cmake_prefix_path.sh'
+[9.435s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib'
+[9.435s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv_msgs', 'ld_library_path_lib')
+[9.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/ld_library_path_lib.ps1'
+[9.487s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/ld_library_path_lib.dsv'
+[9.488s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/ld_library_path_lib.sh'
+[9.490s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/bin'
+[9.491s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/pkgconfig/aruco_opencv_msgs.pc'
+[9.492s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages'
+[9.492s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv_msgs', 'pythonpath')
+[9.538s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/pythonpath.ps1'
+[9.540s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/pythonpath.dsv'
+[9.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/pythonpath.sh'
+[9.545s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/bin'
+[9.592s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.ps1'
+[9.595s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.dsv'
+[9.598s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.sh'
+[9.601s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.bash'
+[9.604s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.zsh'
+[9.606s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/colcon-core/packages/aruco_opencv_msgs)
+[9.681s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gscam)
+[9.755s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam' for CMake module files
+[9.759s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam' for CMake config files
+[9.761s] Level 1:colcon.colcon_core.shell:create_environment_hook('gscam', 'cmake_prefix_path')
+[9.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/cmake_prefix_path.ps1'
+[9.808s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/cmake_prefix_path.dsv'
+[9.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/cmake_prefix_path.sh'
+[9.814s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/lib'
+[9.815s] Level 1:colcon.colcon_core.shell:create_environment_hook('gscam', 'ld_library_path_lib')
+[9.864s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/ld_library_path_lib.ps1'
+[9.866s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/ld_library_path_lib.dsv'
+[9.868s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/gscam/share/gscam/hook/ld_library_path_lib.sh'
+[9.871s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/bin'
+[9.871s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/lib/pkgconfig/gscam.pc'
+[9.872s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/lib/python3.6/site-packages'
+[9.873s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/gscam/bin'
+[9.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.ps1'
+[9.923s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.dsv'
+[9.926s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.sh'
+[9.929s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.bash'
+[9.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/gscam/share/gscam/package.zsh'
+[9.934s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetbot/ece417/ws/install/gscam/share/colcon-core/packages/gscam)
+[10.220s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aruco_opencv_msgs)
+[10.283s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs' for CMake module files
+[10.288s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs' for CMake config files
+[10.291s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv_msgs', 'cmake_prefix_path')
+[10.333s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/cmake_prefix_path.ps1'
+[10.336s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/cmake_prefix_path.dsv'
+[10.338s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/cmake_prefix_path.sh'
+[10.343s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib'
+[10.343s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv_msgs', 'ld_library_path_lib')
+[10.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/ld_library_path_lib.ps1'
+[10.392s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/ld_library_path_lib.dsv'
+[10.394s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/ld_library_path_lib.sh'
+[10.397s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/bin'
+[10.397s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/pkgconfig/aruco_opencv_msgs.pc'
+[10.398s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages'
+[10.399s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv_msgs', 'pythonpath')
+[10.440s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/pythonpath.ps1'
+[10.444s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/pythonpath.dsv'
+[10.446s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/hook/pythonpath.sh'
+[10.448s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/bin'
+[10.500s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.ps1'
+[10.504s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.dsv'
+[10.508s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.sh'
+[10.510s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.bash'
+[10.512s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.zsh'
+[10.515s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/colcon-core/packages/aruco_opencv_msgs)
+[10.517s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/jetbot/ece417/ws/src/ros_aruco_opencv/aruco_opencv' with build type 'ament_cmake'
+[10.517s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/jetbot/ece417/ws/src/ros_aruco_opencv/aruco_opencv'
+[10.565s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.566s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.694s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetbot/ece417/ws/build/aruco_opencv': AMENT_PREFIX_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib PYTHONPATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages:${PYTHONPATH} /usr/local/bin/cmake --build /home/jetbot/ece417/ws/build/aruco_opencv -- -j4 -l4
+[10.888s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetbot/ece417/ws/build/py_pubsub': PYTHONPATH=/home/jetbot/ece417/ws/build/py_pubsub/prefix_override:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/jetbot/ece417/ws/build/py_pubsub/build --no-deps install_data
+[10.916s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetbot/ece417/ws/build/jetbot_ros': PYTHONPATH=/home/jetbot/ece417/ws/build/jetbot_ros/prefix_override:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/jetbot/ece417/ws/build/jetbot_ros/build --no-deps install_data
+[11.098s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetbot/ece417/ws/build/aruco_opencv' returned '0': AMENT_PREFIX_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib PYTHONPATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages:${PYTHONPATH} /usr/local/bin/cmake --build /home/jetbot/ece417/ws/build/aruco_opencv -- -j4 -l4
+[11.387s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/jetbot/ece417/ws/build/aruco_opencv': AMENT_PREFIX_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib PYTHONPATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages:${PYTHONPATH} /usr/local/bin/cmake --install /home/jetbot/ece417/ws/build/aruco_opencv
+[11.601s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aruco_opencv)
+[11.613s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetbot/ece417/ws/build/aruco_opencv' returned '0': AMENT_PREFIX_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib PYTHONPATH=/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages:${PYTHONPATH} /usr/local/bin/cmake --install /home/jetbot/ece417/ws/build/aruco_opencv
+[11.662s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv' for CMake module files
+[11.666s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv' for CMake config files
+[11.668s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv', 'cmake_prefix_path')
+[11.706s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/cmake_prefix_path.ps1'
+[11.708s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/cmake_prefix_path.dsv'
+[11.710s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/cmake_prefix_path.sh'
+[11.713s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/lib'
+[11.714s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv', 'ld_library_path_lib')
+[11.753s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/ld_library_path_lib.ps1'
+[11.755s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/ld_library_path_lib.dsv'
+[11.757s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/ld_library_path_lib.sh'
+[11.758s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/bin'
+[11.759s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/lib/pkgconfig/aruco_opencv.pc'
+[11.760s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/lib/python3.6/site-packages'
+[11.761s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/bin'
+[11.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.ps1'
+[11.803s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.dsv'
+[11.805s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.sh'
+[11.807s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.bash'
+[11.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.zsh'
+[11.810s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetbot/ece417/ws/install/aruco_opencv/share/colcon-core/packages/aruco_opencv)
+[12.114s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aruco_opencv)
+[12.171s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv' for CMake module files
+[12.175s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv' for CMake config files
+[12.177s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv', 'cmake_prefix_path')
+[12.217s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/cmake_prefix_path.ps1'
+[12.221s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/cmake_prefix_path.dsv'
+[12.223s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/cmake_prefix_path.sh'
+[12.227s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/lib'
+[12.227s] Level 1:colcon.colcon_core.shell:create_environment_hook('aruco_opencv', 'ld_library_path_lib')
+[12.274s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/ld_library_path_lib.ps1'
+[12.276s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/ld_library_path_lib.dsv'
+[12.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/hook/ld_library_path_lib.sh'
+[12.281s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/bin'
+[12.281s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/lib/pkgconfig/aruco_opencv.pc'
+[12.282s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/lib/python3.6/site-packages'
+[12.283s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/aruco_opencv/bin'
+[12.326s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.ps1'
+[12.329s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.dsv'
+[12.331s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.sh'
+[12.334s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.bash'
+[12.336s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.zsh'
+[12.338s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetbot/ece417/ws/install/aruco_opencv/share/colcon-core/packages/aruco_opencv)
+[14.057s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_pubsub', 'pythonpath_develop')
+[14.075s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetbot/ece417/ws/build/py_pubsub' returned '0': PYTHONPATH=/home/jetbot/ece417/ws/build/py_pubsub/prefix_override:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/jetbot/ece417/ws/build/py_pubsub/build --no-deps install_data
+[14.104s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/build/py_pubsub/share/py_pubsub/hook/pythonpath_develop.ps1'
+[14.105s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/build/py_pubsub/share/py_pubsub/hook/pythonpath_develop.dsv'
+[14.107s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/build/py_pubsub/share/py_pubsub/hook/pythonpath_develop.sh'
+[14.160s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/py_pubsub' for CMake module files
+[14.163s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/py_pubsub' for CMake config files
+[14.167s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/py_pubsub/lib'
+[14.167s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/py_pubsub/bin'
+[14.167s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/py_pubsub/lib/pkgconfig/py_pubsub.pc'
+[14.168s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages'
+[14.168s] Level 1:colcon.colcon_core.shell:create_environment_hook('py_pubsub', 'pythonpath')
+[14.206s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.ps1'
+[14.208s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.dsv'
+[14.209s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/hook/pythonpath.sh'
+[14.211s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/py_pubsub/bin'
+[14.212s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(py_pubsub)
+[14.249s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/package.ps1'
+[14.251s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/package.dsv'
+[14.253s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/package.sh'
+[14.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/package.bash'
+[14.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/py_pubsub/share/py_pubsub/package.zsh'
+[14.258s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetbot/ece417/ws/install/py_pubsub/share/colcon-core/packages/py_pubsub)
+[14.263s] Level 1:colcon.colcon_core.shell:create_environment_hook('jetbot_ros', 'pythonpath_develop')
+[14.285s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/jetbot/ece417/ws/build/jetbot_ros' returned '0': PYTHONPATH=/home/jetbot/ece417/ws/build/jetbot_ros/prefix_override:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py develop --editable --build-directory /home/jetbot/ece417/ws/build/jetbot_ros/build --no-deps install_data
+[14.303s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/build/jetbot_ros/share/jetbot_ros/hook/pythonpath_develop.ps1'
+[14.305s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/build/jetbot_ros/share/jetbot_ros/hook/pythonpath_develop.dsv'
+[14.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/build/jetbot_ros/share/jetbot_ros/hook/pythonpath_develop.sh'
+[14.360s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/jetbot_ros' for CMake module files
+[14.364s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/jetbot_ros' for CMake config files
+[14.369s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/jetbot_ros/lib'
+[14.369s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/jetbot_ros/bin'
+[14.369s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/jetbot_ros/lib/pkgconfig/jetbot_ros.pc'
+[14.370s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages'
+[14.370s] Level 1:colcon.colcon_core.shell:create_environment_hook('jetbot_ros', 'pythonpath')
+[14.407s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/hook/pythonpath.ps1'
+[14.410s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/hook/pythonpath.dsv'
+[14.411s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/hook/pythonpath.sh'
+[14.413s] Level 1:colcon.colcon_core.environment:checking '/home/jetbot/ece417/ws/install/jetbot_ros/bin'
+[14.414s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(jetbot_ros)
+[14.451s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/package.ps1'
+[14.453s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/package.dsv'
+[14.456s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/package.sh'
+[14.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/package.bash'
+[14.459s] INFO:colcon.colcon_core.shell:Creating package script '/home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/package.zsh'
+[14.460s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/jetbot/ece417/ws/install/jetbot_ros/share/colcon-core/packages/jetbot_ros)
+[14.461s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[14.466s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[14.466s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[14.467s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[14.495s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[14.496s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[14.496s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[14.497s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[14.497s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.NotSupported: Unable to autolaunch a dbus-daemon without a $DISPLAY for X11
+[14.497s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[14.534s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetbot/ece417/ws/install/local_setup.ps1'
+[14.539s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetbot/ece417/ws/install/_local_setup_util_ps1.py'
+[14.549s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetbot/ece417/ws/install/setup.ps1'
+[14.562s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetbot/ece417/ws/install/local_setup.sh'
+[14.565s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/jetbot/ece417/ws/install/_local_setup_util_sh.py'
+[14.567s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetbot/ece417/ws/install/setup.sh'
+[14.582s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetbot/ece417/ws/install/local_setup.bash'
+[14.584s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetbot/ece417/ws/install/setup.bash'
+[14.597s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/jetbot/ece417/ws/install/local_setup.zsh'
+[14.600s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/jetbot/ece417/ws/install/setup.zsh'

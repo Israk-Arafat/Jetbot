@@ -1,0 +1,1798 @@
+[0.000000] (-) TimerEvent: {}
+[0.002191] (aruco_opencv_msgs) JobQueued: {'identifier': 'aruco_opencv_msgs', 'dependencies': OrderedDict()}
+[0.007553] (gscam) JobQueued: {'identifier': 'gscam', 'dependencies': OrderedDict()}
+[0.011594] (jetbot_ros) JobQueued: {'identifier': 'jetbot_ros', 'dependencies': OrderedDict()}
+[0.011754] (py_pubsub) JobQueued: {'identifier': 'py_pubsub', 'dependencies': OrderedDict()}
+[0.011885] (aruco_opencv) JobQueued: {'identifier': 'aruco_opencv', 'dependencies': OrderedDict([('aruco_opencv_msgs', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs')])}
+[0.017251] (aruco_opencv_msgs) JobStarted: {'identifier': 'aruco_opencv_msgs'}
+[0.103301] (-) TimerEvent: {}
+[0.164283] (gscam) JobStarted: {'identifier': 'gscam'}
+[0.211363] (-) TimerEvent: {}
+[0.311643] (jetbot_ros) JobStarted: {'identifier': 'jetbot_ros'}
+[0.312137] (-) TimerEvent: {}
+[0.428136] (-) TimerEvent: {}
+[0.503218] (py_pubsub) JobStarted: {'identifier': 'py_pubsub'}
+[0.533449] (-) TimerEvent: {}
+[0.640565] (-) TimerEvent: {}
+[0.692909] (aruco_opencv_msgs) JobProgress: {'identifier': 'aruco_opencv_msgs', 'progress': 'cmake'}
+[0.693816] (aruco_opencv_msgs) Command: {'cmd': ['/usr/local/bin/cmake', '/home/jetbot/ece417/ws/src/ros_aruco_opencv/aruco_opencv_msgs', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/jetbot/ece417/ws/install/aruco_opencv_msgs'], 'cwd': '/home/jetbot/ece417/ws/build/aruco_opencv_msgs', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/aruco_opencv_msgs'), ('PYTHONPATH', '/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/gscam:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[0.711328] (gscam) JobProgress: {'identifier': 'gscam', 'progress': 'cmake'}
+[0.714902] (gscam) JobProgress: {'identifier': 'gscam', 'progress': 'build'}
+[0.719620] (gscam) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/jetbot/ece417/ws/build/gscam', '--', '-j4', '-l4'], 'cwd': '/home/jetbot/ece417/ws/build/gscam', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/gscam'), ('PYTHONPATH', '/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/gscam:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[0.740974] (-) TimerEvent: {}
+[0.842284] (-) TimerEvent: {}
+[0.943162] (-) TimerEvent: {}
+[1.044096] (-) TimerEvent: {}
+[1.146711] (-) TimerEvent: {}
+[1.247625] (-) TimerEvent: {}
+[1.348554] (-) TimerEvent: {}
+[1.449419] (-) TimerEvent: {}
+[1.550309] (-) TimerEvent: {}
+[1.651147] (-) TimerEvent: {}
+[1.751978] (-) TimerEvent: {}
+[1.853216] (-) TimerEvent: {}
+[1.954056] (-) TimerEvent: {}
+[2.055016] (-) TimerEvent: {}
+[2.156055] (-) TimerEvent: {}
+[2.257004] (-) TimerEvent: {}
+[2.357927] (-) TimerEvent: {}
+[2.458897] (-) TimerEvent: {}
+[2.559708] (-) TimerEvent: {}
+[2.660629] (-) TimerEvent: {}
+[2.766599] (-) TimerEvent: {}
+[2.869375] (-) TimerEvent: {}
+[2.970763] (-) TimerEvent: {}
+[3.072204] (-) TimerEvent: {}
+[3.173894] (-) TimerEvent: {}
+[3.275714] (-) TimerEvent: {}
+[3.382419] (-) TimerEvent: {}
+[3.485931] (-) TimerEvent: {}
+[3.588034] (-) TimerEvent: {}
+[3.690685] (-) TimerEvent: {}
+[3.791546] (-) TimerEvent: {}
+[3.892375] (-) TimerEvent: {}
+[3.993213] (-) TimerEvent: {}
+[4.094032] (-) TimerEvent: {}
+[4.194861] (-) TimerEvent: {}
+[4.297133] (-) TimerEvent: {}
+[4.397971] (-) TimerEvent: {}
+[4.498762] (-) TimerEvent: {}
+[4.599564] (-) TimerEvent: {}
+[4.706073] (-) TimerEvent: {}
+[4.811653] (-) TimerEvent: {}
+[4.855159] (aruco_opencv_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 7.5.0\n'}
+[4.858915] (aruco_opencv_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 7.5.0\n'}
+[4.859671] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.860686] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.861784] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.862779] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.864104] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[4.865580] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[4.866811] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[4.868373] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.873900] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.875629] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[4.876192] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.4 (/opt/ros/humble/install/share/ament_cmake/cmake)\n'}
+[4.876676] (gscam) StdoutLine: {'line': b'[ 20%] Built target gtest_main\n'}
+[4.877340] (gscam) StdoutLine: {'line': b'[ 40%] Built target gtest\n'}
+[4.877865] (gscam) StdoutLine: {'line': b'[ 60%] Built target gscam_node\n'}
+[4.878496] (gscam) StdoutLine: {'line': b'[ 80%] Built target gscam\n'}
+[4.878995] (gscam) StdoutLine: {'line': b'[100%] Built target smoke_test\n'}
+[4.879518] (gscam) CommandEnded: {'returncode': 0}
+[4.912295] (-) TimerEvent: {}
+[5.014961] (-) TimerEvent: {}
+[5.116881] (-) TimerEvent: {}
+[5.217714] (-) TimerEvent: {}
+[5.258621] (gscam) JobProgress: {'identifier': 'gscam', 'progress': 'install'}
+[5.317978] (-) TimerEvent: {}
+[5.420936] (-) TimerEvent: {}
+[5.488895] (gscam) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/jetbot/ece417/ws/build/gscam'], 'cwd': '/home/jetbot/ece417/ws/build/gscam', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/gscam'), ('PYTHONPATH', '/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/gscam:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[5.521186] (-) TimerEvent: {}
+[5.623426] (-) TimerEvent: {}
+[5.689620] (gscam) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.691413] (gscam) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[5.692677] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/lib/gscam/gscam_node\n'}
+[5.693669] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/library_path.sh\n'}
+[5.694613] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/library_path.dsv\n'}
+[5.695577] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/ament_index/resource_index/package_run_dependencies/gscam\n'}
+[5.696477] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/ament_index/resource_index/parent_prefix_path/gscam\n'}
+[5.697365] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/ament_prefix_path.sh\n'}
+[5.698261] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/ament_prefix_path.dsv\n'}
+[5.699122] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/path.sh\n'}
+[5.699948] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/path.dsv\n'}
+[5.700748] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/local_setup.bash\n'}
+[5.701532] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/local_setup.sh\n'}
+[5.702352] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/local_setup.zsh\n'}
+[5.703163] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/local_setup.dsv\n'}
+[5.703865] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/package.dsv\n'}
+[5.714322] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/ament_index/resource_index/packages/gscam\n'}
+[5.715273] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/ament_index/resource_index/rclcpp_components/gscam\n'}
+[5.716160] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[5.717002] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[5.717852] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[5.718746] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[5.719557] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/gscamConfig.cmake\n'}
+[5.720227] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/gscamConfig-version.cmake\n'}
+[5.720910] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/package.xml\n'}
+[5.723577] (-) TimerEvent: {}
+[5.724557] (gscam) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:62 (file):\n'}
+[5.725535] (gscam) StderrLine: {'line': b'  Policy CMP0009 is not set: FILE GLOB_RECURSE calls should not follow\n'}
+[5.726584] (gscam) StderrLine: {'line': b'  symlinks by default.  Run "cmake --help-policy CMP0009" for policy details.\n'}
+[5.727344] (gscam) StderrLine: {'line': b'  Use the cmake_policy command to set the policy and suppress this warning.\n'}
+[5.727980] (gscam) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[5.728570] (gscam) StderrLine: {'line': b'  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:380 (ament_cmake_symlink_install_directory)\n'}
+[5.729242] (gscam) StderrLine: {'line': b'  cmake_install.cmake:46 (include)\n'}
+[5.730333] (gscam) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[5.731067] (gscam) StderrLine: {'line': b'\x1b[0m\n'}
+[5.731756] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/build/.built_by\n'}
+[5.738097] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/build/COLCON_IGNORE\n'}
+[5.738743] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/component_pipeline_launch.py\n'}
+[5.739446] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/csi_cam_640x360.ini\n'}
+[5.746616] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/decklink.launch.xml\n'}
+[5.747411] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/.colcon_install_layout\n'}
+[5.748135] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/COLCON_IGNORE\n'}
+[5.748858] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/_local_setup_util_ps1.py\n'}
+[5.749365] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/_local_setup_util_sh.py\n'}
+[5.749879] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/local_setup.bash\n'}
+[5.750521] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/local_setup.ps1\n'}
+[5.751107] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/local_setup.sh\n'}
+[5.751723] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/local_setup.zsh\n'}
+[5.752347] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/setup.bash\n'}
+[5.752915] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/setup.ps1\n'}
+[5.753493] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/setup.sh\n'}
+[5.754162] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/install/setup.zsh\n'}
+[5.754791] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/log/COLCON_IGNORE\n'}
+[5.755497] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/log/build_2025-10-08_04-15-57/events.log\n'}
+[5.756249] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/log/build_2025-10-08_04-15-57/logger_all.log\n'}
+[5.756961] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/log/latest/events.log\n'}
+[5.757677] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/log/latest/logger_all.log\n'}
+[5.770590] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/log/latest_build/events.log\n'}
+[5.771477] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/log/latest_build/logger_all.log\n'}
+[5.772167] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/minoru.launch.xml\n'}
+[5.772852] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/nvcsi.launch.xml\n'}
+[5.773529] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/osx.launch.xml\n'}
+[5.774249] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/uncalibrated_parameters.ini\n'}
+[5.774996] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/v4l.launch.xml\n'}
+[5.775635] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/v4ljpeg.launch.xml\n'}
+[5.776206] (gscam) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/videofile.launch.xml\n'}
+[5.776764] (gscam) StdoutLine: {'line': b'-- Up-to-date: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/export_gscamExport.cmake\n'}
+[5.777324] (gscam) StdoutLine: {'line': b'-- Up-to-date: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/export_gscamExport-noconfig.cmake\n'}
+[5.777863] (gscam) StdoutLine: {'line': b'-- Up-to-date: /home/jetbot/ece417/ws/install/gscam/lib/libgscam.so\n'}
+[5.814341] (gscam) CommandEnded: {'returncode': 0}
+[5.825335] (-) TimerEvent: {}
+[5.932776] (-) TimerEvent: {}
+[6.040097] (-) TimerEvent: {}
+[6.142392] (-) TimerEvent: {}
+[6.244488] (-) TimerEvent: {}
+[6.345316] (-) TimerEvent: {}
+[6.446973] (-) TimerEvent: {}
+[6.552945] (-) TimerEvent: {}
+[6.665630] (-) TimerEvent: {}
+[6.772553] (-) TimerEvent: {}
+[6.841023] (gscam) JobEnded: {'identifier': 'gscam', 'rc': 0}
+[6.872763] (-) TimerEvent: {}
+[6.973660] (-) TimerEvent: {}
+[7.082270] (-) TimerEvent: {}
+[7.184350] (-) TimerEvent: {}
+[7.285178] (-) TimerEvent: {}
+[7.386055] (-) TimerEvent: {}
+[7.486954] (-) TimerEvent: {}
+[7.587912] (-) TimerEvent: {}
+[7.690723] (-) TimerEvent: {}
+[7.716209] (py_pubsub) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--editable', '--build-directory', '/home/jetbot/ece417/ws/build/py_pubsub/build', '--no-deps', 'install_data'], 'cwd': '/home/jetbot/ece417/ws/build/py_pubsub', 'env': {'PYTHONIOENCODING': 'utf-8', 'HOSTNAME': 'nano-4gb-jp45', 'ROS_PACKAGE_PATH': '/ros_deep_learning/install/ros_deep_learning/share', 'LD_LIBRARY_PATH': '/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:', 'SHLVL': '1', 'OLDPWD': '/home/jetbot/ece417', 'CYCLONEDDS_URI': 'file:///home/jetbot/ece417/cyclonedds.xml', 'HOME': '/root', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'PKG_CONFIG_PATH': '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'en_US.UTF-8', 'LD_PRELOAD': '/usr/lib/aarch64-linux-gnu/libgomp.so.1', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_ROOT': '/opt/ros/humble', 'AMENT_PREFIX_PATH': '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'PWD': '/home/jetbot/ece417/ws/build/py_pubsub', 'PYTHONPATH': '/home/jetbot/ece417/ws/build/py_pubsub/prefix_override:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages', 'NVIDIA_VISIBLE_DEVICES': 'all', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'}, 'shell': False}
+[7.790983] (-) TimerEvent: {}
+[7.836363] (jetbot_ros) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--editable', '--build-directory', '/home/jetbot/ece417/ws/build/jetbot_ros/build', '--no-deps', 'install_data'], 'cwd': '/home/jetbot/ece417/ws/build/jetbot_ros', 'env': {'PYTHONIOENCODING': 'utf-8', 'HOSTNAME': 'nano-4gb-jp45', 'ROS_PACKAGE_PATH': '/ros_deep_learning/install/ros_deep_learning/share', 'LD_LIBRARY_PATH': '/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:', 'SHLVL': '1', 'OLDPWD': '/home/jetbot/ece417', 'CYCLONEDDS_URI': 'file:///home/jetbot/ece417/cyclonedds.xml', 'HOME': '/root', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'PKG_CONFIG_PATH': '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'en_US.UTF-8', 'LD_PRELOAD': '/usr/lib/aarch64-linux-gnu/libgomp.so.1', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_ROOT': '/opt/ros/humble', 'AMENT_PREFIX_PATH': '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'PWD': '/home/jetbot/ece417/ws/build/jetbot_ros', 'PYTHONPATH': '/home/jetbot/ece417/ws/build/jetbot_ros/prefix_override:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages', 'NVIDIA_VISIBLE_DEVICES': 'all', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'}, 'shell': False}
+[7.894374] (-) TimerEvent: {}
+[7.996407] (-) TimerEvent: {}
+[8.098006] (-) TimerEvent: {}
+[8.200578] (-) TimerEvent: {}
+[8.303044] (-) TimerEvent: {}
+[8.405098] (-) TimerEvent: {}
+[8.507869] (-) TimerEvent: {}
+[8.547981] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3.6 (found version "3.6.9") found components: Interpreter \n'}
+[8.608121] (-) TimerEvent: {}
+[8.710532] (-) TimerEvent: {}
+[8.812887] (-) TimerEvent: {}
+[8.915700] (-) TimerEvent: {}
+[9.018073] (-) TimerEvent: {}
+[9.052192] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[9.118272] (-) TimerEvent: {}
+[9.220308] (-) TimerEvent: {}
+[9.308549] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/install/share/rosidl_default_generators/cmake)\n'}
+[9.320515] (-) TimerEvent: {}
+[9.348339] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.402758] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.4 (/opt/ros/humble/install/share/rosidl_adapter/cmake)\n'}
+[9.420686] (-) TimerEvent: {}
+[9.468386] (jetbot_ros) StderrLine: {'line': b"/usr/local/lib/python3.6/dist-packages/setuptools/dist.py:726: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[9.469393] (jetbot_ros) StderrLine: {'line': b'  % (opt, underscore_opt)\n'}
+[9.521000] (-) TimerEvent: {}
+[9.623206] (-) TimerEvent: {}
+[9.631399] (py_pubsub) StdoutLine: {'line': b'running develop\n'}
+[9.632915] (py_pubsub) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/easy_install.py:159: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[9.633576] (py_pubsub) StderrLine: {'line': b'  EasyInstallDeprecationWarning,\n'}
+[9.639174] (py_pubsub) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/install.py:37: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[9.639875] (py_pubsub) StderrLine: {'line': b'  setuptools.SetuptoolsDeprecationWarning,\n'}
+[9.713454] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.723389] (-) TimerEvent: {}
+[9.745255] (jetbot_ros) StdoutLine: {'line': b'running develop\n'}
+[9.746701] (jetbot_ros) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/easy_install.py:159: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[9.747308] (jetbot_ros) StderrLine: {'line': b'  EasyInstallDeprecationWarning,\n'}
+[9.753262] (jetbot_ros) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/install.py:37: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[9.754039] (jetbot_ros) StderrLine: {'line': b'  setuptools.SetuptoolsDeprecationWarning,\n'}
+[9.823657] (-) TimerEvent: {}
+[9.926204] (-) TimerEvent: {}
+[9.999682] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.2.3 (/opt/ros/humble/install/share/std_msgs/cmake)\n'}
+[10.026307] (-) TimerEvent: {}
+[10.128351] (-) TimerEvent: {}
+[10.229257] (-) TimerEvent: {}
+[10.330730] (-) TimerEvent: {}
+[10.438427] (-) TimerEvent: {}
+[10.456534] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.3 (/opt/ros/humble/install/share/geometry_msgs/cmake)\n'}
+[10.538585] (-) TimerEvent: {}
+[10.640726] (-) TimerEvent: {}
+[10.698523] (py_pubsub) StdoutLine: {'line': b'running egg_info\n'}
+[10.699276] (py_pubsub) StdoutLine: {'line': b'writing py_pubsub.egg-info/PKG-INFO\n'}
+[10.699889] (py_pubsub) StdoutLine: {'line': b'writing dependency_links to py_pubsub.egg-info/dependency_links.txt\n'}
+[10.700491] (py_pubsub) StdoutLine: {'line': b'writing entry points to py_pubsub.egg-info/entry_points.txt\n'}
+[10.702590] (py_pubsub) StdoutLine: {'line': b'writing requirements to py_pubsub.egg-info/requires.txt\n'}
+[10.703611] (py_pubsub) StdoutLine: {'line': b'writing top-level names to py_pubsub.egg-info/top_level.txt\n'}
+[10.713106] (py_pubsub) StdoutLine: {'line': b"reading manifest file 'py_pubsub.egg-info/SOURCES.txt'\n"}
+[10.727235] (py_pubsub) StdoutLine: {'line': b"writing manifest file 'py_pubsub.egg-info/SOURCES.txt'\n"}
+[10.740954] (-) TimerEvent: {}
+[10.833537] (jetbot_ros) StdoutLine: {'line': b'running egg_info\n'}
+[10.834535] (jetbot_ros) StdoutLine: {'line': b'writing jetbot_ros.egg-info/PKG-INFO\n'}
+[10.835352] (jetbot_ros) StdoutLine: {'line': b'writing dependency_links to jetbot_ros.egg-info/dependency_links.txt\n'}
+[10.836340] (jetbot_ros) StdoutLine: {'line': b'writing entry points to jetbot_ros.egg-info/entry_points.txt\n'}
+[10.837235] (jetbot_ros) StdoutLine: {'line': b'writing requirements to jetbot_ros.egg-info/requires.txt\n'}
+[10.837961] (jetbot_ros) StdoutLine: {'line': b'writing top-level names to jetbot_ros.egg-info/top_level.txt\n'}
+[10.841102] (-) TimerEvent: {}
+[10.849975] (jetbot_ros) StdoutLine: {'line': b"reading manifest file 'jetbot_ros.egg-info/SOURCES.txt'\n"}
+[10.861705] (jetbot_ros) StdoutLine: {'line': b"writing manifest file 'jetbot_ros.egg-info/SOURCES.txt'\n"}
+[10.941355] (-) TimerEvent: {}
+[10.966681] (py_pubsub) StdoutLine: {'line': b'running build_ext\n'}
+[10.967624] (py_pubsub) StdoutLine: {'line': b'Creating /home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages/py-pubsub.egg-link (link to .)\n'}
+[10.975154] (py_pubsub) StdoutLine: {'line': b'Installing listener script to /home/jetbot/ece417/ws/install/py_pubsub/lib/py_pubsub\n'}
+[10.975892] (py_pubsub) StdoutLine: {'line': b'Installing talker script to /home/jetbot/ece417/ws/install/py_pubsub/lib/py_pubsub\n'}
+[10.976871] (py_pubsub) StdoutLine: {'line': b'\n'}
+[10.977540] (py_pubsub) StdoutLine: {'line': b'Installed /home/jetbot/ece417/ws/build/py_pubsub\n'}
+[10.978245] (py_pubsub) StdoutLine: {'line': b'running install_data\n'}
+[11.041622] (-) TimerEvent: {}
+[11.123941] (py_pubsub) CommandEnded: {'returncode': 0}
+[11.147078] (-) TimerEvent: {}
+[11.164191] (jetbot_ros) StdoutLine: {'line': b'running build_ext\n'}
+[11.179383] (jetbot_ros) StdoutLine: {'line': b'Creating /home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages/jetbot-ros.egg-link (link to .)\n'}
+[11.180173] (jetbot_ros) StdoutLine: {'line': b'Installing data_collection script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[11.180826] (jetbot_ros) StdoutLine: {'line': b'Installing gazebo_spawn script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[11.181409] (jetbot_ros) StdoutLine: {'line': b'Installing motors_nvidia script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[11.182001] (jetbot_ros) StdoutLine: {'line': b'Installing motors_sparkfun script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[11.182642] (jetbot_ros) StdoutLine: {'line': b'Installing motors_waveshare script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[11.183239] (jetbot_ros) StdoutLine: {'line': b'Installing nav_model script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[11.183822] (jetbot_ros) StdoutLine: {'line': b'Installing oled_ssd1306 script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[11.184431] (jetbot_ros) StdoutLine: {'line': b'Installing teleop_keyboard script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[11.184988] (jetbot_ros) StdoutLine: {'line': b'\n'}
+[11.185633] (jetbot_ros) StdoutLine: {'line': b'Installed /home/jetbot/ece417/ws/build/jetbot_ros\n'}
+[11.186326] (jetbot_ros) StdoutLine: {'line': b'running install_data\n'}
+[11.252472] (-) TimerEvent: {}
+[11.362566] (-) TimerEvent: {}
+[11.377108] (py_pubsub) JobEnded: {'identifier': 'py_pubsub', 'rc': 0}
+[11.425750] (jetbot_ros) CommandEnded: {'returncode': 0}
+[11.467803] (-) TimerEvent: {}
+[11.583907] (-) TimerEvent: {}
+[11.597678] (jetbot_ros) JobEnded: {'identifier': 'jetbot_ros', 'rc': 0}
+[11.684125] (-) TimerEvent: {}
+[11.784869] (-) TimerEvent: {}
+[11.885688] (-) TimerEvent: {}
+[11.986806] (-) TimerEvent: {}
+[12.088121] (-) TimerEvent: {}
+[12.188903] (-) TimerEvent: {}
+[12.289665] (-) TimerEvent: {}
+[12.390477] (-) TimerEvent: {}
+[12.421161] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/install/share/ament_cmake_ros/cmake)\n'}
+[12.490659] (-) TimerEvent: {}
+[12.591420] (-) TimerEvent: {}
+[12.692133] (-) TimerEvent: {}
+[12.792962] (-) TimerEvent: {}
+[12.893740] (-) TimerEvent: {}
+[12.994686] (-) TimerEvent: {}
+[13.095437] (-) TimerEvent: {}
+[13.196181] (-) TimerEvent: {}
+[13.296930] (-) TimerEvent: {}
+[13.397775] (-) TimerEvent: {}
+[13.498594] (-) TimerEvent: {}
+[13.515919] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[13.598777] (-) TimerEvent: {}
+[13.699541] (-) TimerEvent: {}
+[13.800317] (-) TimerEvent: {}
+[13.901054] (-) TimerEvent: {}
+[14.001812] (-) TimerEvent: {}
+[14.102579] (-) TimerEvent: {}
+[14.203343] (-) TimerEvent: {}
+[14.304188] (-) TimerEvent: {}
+[14.405008] (-) TimerEvent: {}
+[14.505839] (-) TimerEvent: {}
+[14.606649] (-) TimerEvent: {}
+[14.707376] (-) TimerEvent: {}
+[14.808156] (-) TimerEvent: {}
+[14.908919] (-) TimerEvent: {}
+[14.910184] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[15.009188] (-) TimerEvent: {}
+[15.039689] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3.6 (found suitable version "3.6.9", minimum required is "3.6") \n'}
+[15.052426] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/install/share/python_cmake_module/cmake)\n'}
+[15.109416] (-) TimerEvent: {}
+[15.205208] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.6m.so (found suitable version "3.6.9", minimum required is "3.5") \n'}
+[15.206071] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3.6\n'}
+[15.206701] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.6m\n'}
+[15.207193] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.6m.so\n'}
+[15.209604] (-) TimerEvent: {}
+[15.310324] (-) TimerEvent: {}
+[15.322362] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[15.410510] (-) TimerEvent: {}
+[15.511368] (-) TimerEvent: {}
+[15.612206] (-) TimerEvent: {}
+[15.713041] (-) TimerEvent: {}
+[15.779133] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.6 (/opt/ros/humble/install/share/ament_lint_auto/cmake)\n'}
+[15.813277] (-) TimerEvent: {}
+[15.834787] (aruco_opencv_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[15.852978] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Configuring done (15.0s)\n'}
+[15.913569] (-) TimerEvent: {}
+[16.014517] (-) TimerEvent: {}
+[16.046081] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[16.060586] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/jetbot/ece417/ws/build/aruco_opencv_msgs\n'}
+[16.115446] (aruco_opencv_msgs) CommandEnded: {'returncode': 0}
+[16.118226] (-) TimerEvent: {}
+[16.125657] (aruco_opencv_msgs) JobProgress: {'identifier': 'aruco_opencv_msgs', 'progress': 'build'}
+[16.126303] (aruco_opencv_msgs) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/jetbot/ece417/ws/build/aruco_opencv_msgs', '--', '-j4', '-l4'], 'cwd': '/home/jetbot/ece417/ws/build/aruco_opencv_msgs', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/aruco_opencv_msgs'), ('PYTHONPATH', '/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/gscam:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[16.218545] (-) TimerEvent: {}
+[16.319323] (-) TimerEvent: {}
+[16.352759] (aruco_opencv_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[16.373457] (aruco_opencv_msgs) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[16.392277] (aruco_opencv_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_symlink_aruco_opencv_msgs\n'}
+[16.419505] (-) TimerEvent: {}
+[16.520265] (-) TimerEvent: {}
+[16.622791] (-) TimerEvent: {}
+[16.725145] (-) TimerEvent: {}
+[16.827518] (-) TimerEvent: {}
+[16.929868] (-) TimerEvent: {}
+[17.032574] (-) TimerEvent: {}
+[17.135053] (-) TimerEvent: {}
+[17.238275] (-) TimerEvent: {}
+[17.339164] (-) TimerEvent: {}
+[17.441555] (-) TimerEvent: {}
+[17.543679] (-) TimerEvent: {}
+[17.646053] (-) TimerEvent: {}
+[17.748452] (-) TimerEvent: {}
+[17.851211] (-) TimerEvent: {}
+[17.953594] (-) TimerEvent: {}
+[18.057936] (-) TimerEvent: {}
+[18.117817] (aruco_opencv_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[18.120712] (aruco_opencv_msgs) StdoutLine: {'line': b'creating aruco_opencv_msgs.egg-info\n'}
+[18.121499] (aruco_opencv_msgs) StdoutLine: {'line': b'writing aruco_opencv_msgs.egg-info/PKG-INFO\n'}
+[18.122259] (aruco_opencv_msgs) StdoutLine: {'line': b'writing dependency_links to aruco_opencv_msgs.egg-info/dependency_links.txt\n'}
+[18.123047] (aruco_opencv_msgs) StdoutLine: {'line': b'writing top-level names to aruco_opencv_msgs.egg-info/top_level.txt\n'}
+[18.124160] (aruco_opencv_msgs) StdoutLine: {'line': b"writing manifest file 'aruco_opencv_msgs.egg-info/SOURCES.txt'\n"}
+[18.132880] (aruco_opencv_msgs) StdoutLine: {'line': b"reading manifest file 'aruco_opencv_msgs.egg-info/SOURCES.txt'\n"}
+[18.136785] (aruco_opencv_msgs) StdoutLine: {'line': b"writing manifest file 'aruco_opencv_msgs.egg-info/SOURCES.txt'\n"}
+[18.159223] (-) TimerEvent: {}
+[18.246873] (aruco_opencv_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_aruco_opencv_msgs_egg\n'}
+[18.259391] (-) TimerEvent: {}
+[18.360110] (-) TimerEvent: {}
+[18.460796] (-) TimerEvent: {}
+[18.561540] (-) TimerEvent: {}
+[18.662350] (-) TimerEvent: {}
+[18.727379] (aruco_opencv_msgs) StdoutLine: {'line': b'[  4%] Built target aruco_opencv_msgs__cpp\n'}
+[18.745792] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[18.746891] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[18.747614] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[18.762556] (-) TimerEvent: {}
+[18.864210] (-) TimerEvent: {}
+[18.967054] (-) TimerEvent: {}
+[19.049906] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/aruco_detection__functions.c.o\x1b[0m\n'}
+[19.067249] (-) TimerEvent: {}
+[19.168065] (-) TimerEvent: {}
+[19.268802] (-) TimerEvent: {}
+[19.340099] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/board_pose__functions.c.o\x1b[0m\n'}
+[19.369071] (-) TimerEvent: {}
+[19.473010] (-) TimerEvent: {}
+[19.561234] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_c.dir/rosidl_generator_c/aruco_opencv_msgs/msg/detail/marker_pose__functions.c.o\x1b[0m\n'}
+[19.573343] (-) TimerEvent: {}
+[19.683114] (-) TimerEvent: {}
+[19.769578] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 19%] \x1b[32m\x1b[1mLinking C shared library libaruco_opencv_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[19.783307] (-) TimerEvent: {}
+[19.868975] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 19%] Built target aruco_opencv_msgs__rosidl_generator_c\n'}
+[19.883500] (-) TimerEvent: {}
+[19.896372] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[19.983678] (-) TimerEvent: {}
+[20.085329] (-) TimerEvent: {}
+[20.187504] (-) TimerEvent: {}
+[20.288983] (-) TimerEvent: {}
+[20.391380] (-) TimerEvent: {}
+[20.493348] (-) TimerEvent: {}
+[20.596043] (-) TimerEvent: {}
+[20.620772] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_opencv_msgs/msg/aruco_detection__type_support.cpp.o\x1b[0m\n'}
+[20.696237] (-) TimerEvent: {}
+[20.798577] (-) TimerEvent: {}
+[20.901092] (-) TimerEvent: {}
+[20.924567] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.cpp.o\x1b[0m\n'}
+[21.001269] (-) TimerEvent: {}
+[21.103637] (-) TimerEvent: {}
+[21.206260] (-) TimerEvent: {}
+[21.248307] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_opencv_msgs/msg/detail/dds_fastrtps/aruco_detection__type_support.cpp.o\x1b[0m\n'}
+[21.306334] (-) TimerEvent: {}
+[21.407757] (-) TimerEvent: {}
+[21.509938] (-) TimerEvent: {}
+[21.610800] (-) TimerEvent: {}
+[21.712444] (-) TimerEvent: {}
+[21.813928] (-) TimerEvent: {}
+[21.914825] (-) TimerEvent: {}
+[21.955117] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_opencv_msgs/msg/board_pose__type_support.cpp.o\x1b[0m\n'}
+[22.015018] (-) TimerEvent: {}
+[22.116954] (-) TimerEvent: {}
+[22.219060] (-) TimerEvent: {}
+[22.321796] (-) TimerEvent: {}
+[22.350559] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_opencv_msgs/msg/detail/aruco_detection__type_support_c.cpp.o\x1b[0m\n'}
+[22.422024] (-) TimerEvent: {}
+[22.524651] (-) TimerEvent: {}
+[22.626808] (-) TimerEvent: {}
+[22.650428] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_opencv_msgs/msg/detail/board_pose__type_support.cpp.o\x1b[0m\n'}
+[22.727030] (-) TimerEvent: {}
+[22.827884] (-) TimerEvent: {}
+[22.930461] (-) TimerEvent: {}
+[23.033026] (-) TimerEvent: {}
+[23.131161] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/aruco_opencv_msgs/msg/marker_pose__type_support.cpp.o\x1b[0m\n'}
+[23.133243] (-) TimerEvent: {}
+[23.235734] (-) TimerEvent: {}
+[23.337103] (-) TimerEvent: {}
+[23.368266] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_opencv_msgs/msg/detail/dds_fastrtps/board_pose__type_support.cpp.o\x1b[0m\n'}
+[23.437324] (-) TimerEvent: {}
+[23.539511] (-) TimerEvent: {}
+[23.640381] (-) TimerEvent: {}
+[23.741234] (-) TimerEvent: {}
+[23.842153] (-) TimerEvent: {}
+[23.920918] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_opencv_msgs/msg/detail/board_pose__type_support_c.cpp.o\x1b[0m\n'}
+[23.942304] (-) TimerEvent: {}
+[24.035234] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/aruco_opencv_msgs/msg/detail/marker_pose__type_support.cpp.o\x1b[0m\n'}
+[24.042499] (-) TimerEvent: {}
+[24.143357] (-) TimerEvent: {}
+[24.241101] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 44%] \x1b[32m\x1b[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[24.243551] (-) TimerEvent: {}
+[24.345425] (-) TimerEvent: {}
+[24.375905] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 44%] Built target aruco_opencv_msgs__rosidl_typesupport_cpp\n'}
+[24.395732] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 46%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[24.445632] (-) TimerEvent: {}
+[24.547924] (-) TimerEvent: {}
+[24.655055] (-) TimerEvent: {}
+[24.756014] (-) TimerEvent: {}
+[24.858143] (-) TimerEvent: {}
+[24.960058] (-) TimerEvent: {}
+[25.062139] (-) TimerEvent: {}
+[25.164184] (-) TimerEvent: {}
+[25.216191] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/aruco_opencv_msgs/msg/detail/dds_fastrtps/marker_pose__type_support.cpp.o\x1b[0m\n'}
+[25.264385] (-) TimerEvent: {}
+[25.312368] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[25.364581] (-) TimerEvent: {}
+[25.445407] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/aruco_opencv_msgs/msg/detail/marker_pose__type_support_c.cpp.o\x1b[0m\n'}
+[25.464773] (-) TimerEvent: {}
+[25.555510] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 53%] Built target aruco_opencv_msgs__rosidl_typesupport_introspection_cpp\n'}
+[25.564974] (-) TimerEvent: {}
+[25.593292] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 55%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[25.665165] (-) TimerEvent: {}
+[25.767067] (-) TimerEvent: {}
+[25.868327] (-) TimerEvent: {}
+[25.969165] (-) TimerEvent: {}
+[26.070066] (-) TimerEvent: {}
+[26.175011] (-) TimerEvent: {}
+[26.276447] (-) TimerEvent: {}
+[26.377621] (-) TimerEvent: {}
+[26.479046] (-) TimerEvent: {}
+[26.581408] (-) TimerEvent: {}
+[26.682286] (-) TimerEvent: {}
+[26.783130] (-) TimerEvent: {}
+[26.803730] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.c.o\x1b[0m\n'}
+[26.883310] (-) TimerEvent: {}
+[26.902463] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[26.969449] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_opencv_msgs/msg/detail/board_pose__type_support.c.o\x1b[0m\n'}
+[26.983536] (-) TimerEvent: {}
+[27.012837] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 63%] \x1b[32m\x1b[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[27.083738] (-) TimerEvent: {}
+[27.138062] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/aruco_opencv_msgs/msg/detail/marker_pose__type_support.c.o\x1b[0m\n'}
+[27.140038] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 65%] Built target aruco_opencv_msgs__rosidl_typesupport_fastrtps_c\n'}
+[27.183952] (-) TimerEvent: {}
+[27.248527] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 65%] Built target aruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[27.263787] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32m\x1b[1mLinking C shared library libaruco_opencv_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[27.284129] (-) TimerEvent: {}
+[27.334354] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 68%] Built target aruco_opencv_msgs__rosidl_typesupport_introspection_c\n'}
+[27.384346] (-) TimerEvent: {}
+[27.490949] (-) TimerEvent: {}
+[27.523543] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_opencv_msgs/msg/board_pose__type_support.cpp.o\x1b[0m\n'}
+[27.524472] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_opencv_msgs/msg/aruco_detection__type_support.cpp.o\x1b[0m\n'}
+[27.525976] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/aruco_opencv_msgs/msg/marker_pose__type_support.cpp.o\x1b[0m\n'}
+[27.591193] (-) TimerEvent: {}
+[27.632712] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library libaruco_opencv_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[27.691390] (-) TimerEvent: {}
+[27.725967] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 76%] Built target aruco_opencv_msgs__rosidl_typesupport_c\n'}
+[27.756750] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 76%] Built target aruco_opencv_msgs\n'}
+[27.791033] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[27.791736] (-) TimerEvent: {}
+[27.892394] (-) TimerEvent: {}
+[27.993838] (-) TimerEvent: {}
+[28.094591] (-) TimerEvent: {}
+[28.195261] (-) TimerEvent: {}
+[28.295976] (-) TimerEvent: {}
+[28.396713] (-) TimerEvent: {}
+[28.497458] (-) TimerEvent: {}
+[28.598230] (-) TimerEvent: {}
+[28.698904] (-) TimerEvent: {}
+[28.799651] (-) TimerEvent: {}
+[28.900474] (-) TimerEvent: {}
+[29.001267] (-) TimerEvent: {}
+[29.102036] (-) TimerEvent: {}
+[29.202840] (-) TimerEvent: {}
+[29.303503] (-) TimerEvent: {}
+[29.404237] (-) TimerEvent: {}
+[29.504944] (-) TimerEvent: {}
+[29.605718] (-) TimerEvent: {}
+[29.706567] (-) TimerEvent: {}
+[29.807338] (-) TimerEvent: {}
+[29.908122] (-) TimerEvent: {}
+[30.008933] (-) TimerEvent: {}
+[30.109778] (-) TimerEvent: {}
+[30.210579] (-) TimerEvent: {}
+[30.313670] (-) TimerEvent: {}
+[30.414428] (-) TimerEvent: {}
+[30.515227] (-) TimerEvent: {}
+[30.615951] (-) TimerEvent: {}
+[30.716660] (-) TimerEvent: {}
+[30.817370] (-) TimerEvent: {}
+[30.918091] (-) TimerEvent: {}
+[31.018889] (-) TimerEvent: {}
+[31.065627] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 78%] Built target aruco_opencv_msgs__py\n'}
+[31.098404] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_opencv_msgs/msg/_aruco_detection_s.c.o\x1b[0m\n'}
+[31.099221] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_opencv_msgs/msg/_board_pose_s.c.o\x1b[0m\n'}
+[31.099844] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_generator_py.dir/rosidl_generator_py/aruco_opencv_msgs/msg/_marker_pose_s.c.o\x1b[0m\n'}
+[31.119097] (-) TimerEvent: {}
+[31.220221] (-) TimerEvent: {}
+[31.321111] (-) TimerEvent: {}
+[31.424143] (-) TimerEvent: {}
+[31.526974] (-) TimerEvent: {}
+[31.551598] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/aruco_opencv_msgs/libaruco_opencv_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[31.627172] (-) TimerEvent: {}
+[31.675143] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 87%] Built target aruco_opencv_msgs__rosidl_generator_py\n'}
+[31.710037] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[31.710919] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[31.712180] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/aruco_opencv_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[31.727437] (-) TimerEvent: {}
+[31.828289] (-) TimerEvent: {}
+[31.930592] (-) TimerEvent: {}
+[32.033019] (-) TimerEvent: {}
+[32.066877] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_c.cpython-36m-aarch64-linux-gnu.so\x1b[0m\n'}
+[32.067670] (aruco_opencv_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_introspection_c.cpython-36m-aarch64-linux-gnu.so\x1b[0m\n'}
+[32.068495] (aruco_opencv_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c.cpython-36m-aarch64-linux-gnu.so\x1b[0m\n'}
+[32.133295] (-) TimerEvent: {}
+[32.199165] (aruco_opencv_msgs) StdoutLine: {'line': b'[100%] Built target aruco_opencv_msgs__rosidl_typesupport_c__pyext\n'}
+[32.200305] (aruco_opencv_msgs) StdoutLine: {'line': b'[100%] Built target aruco_opencv_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[32.201006] (aruco_opencv_msgs) StdoutLine: {'line': b'[100%] Built target aruco_opencv_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[32.233498] (-) TimerEvent: {}
+[32.235588] (aruco_opencv_msgs) CommandEnded: {'returncode': 0}
+[32.333829] (-) TimerEvent: {}
+[32.434757] (-) TimerEvent: {}
+[32.535425] (-) TimerEvent: {}
+[32.636172] (-) TimerEvent: {}
+[32.737473] (-) TimerEvent: {}
+[32.745067] (aruco_opencv_msgs) JobProgress: {'identifier': 'aruco_opencv_msgs', 'progress': 'install'}
+[32.750542] (aruco_opencv_msgs) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/jetbot/ece417/ws/build/aruco_opencv_msgs'], 'cwd': '/home/jetbot/ece417/ws/build/aruco_opencv_msgs', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/aruco_opencv_msgs'), ('PYTHONPATH', '/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/gscam:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[32.837752] (-) TimerEvent: {}
+[32.925581] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[32.927759] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[32.928789] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/ament_index/resource_index/rosidl_interfaces/aruco_opencv_msgs\n'}
+[32.938005] (-) TimerEvent: {}
+[32.941233] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/aruco_detection.h\n'}
+[32.950482] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/board_pose.h\n'}
+[32.961062] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__functions.h\n'}
+[32.969462] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__struct.h\n'}
+[32.979584] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__type_support.h\n'}
+[32.988591] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__functions.h\n'}
+[32.996891] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__struct.h\n'}
+[33.005179] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__type_support.h\n'}
+[33.013629] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__functions.h\n'}
+[33.021945] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__struct.h\n'}
+[33.030445] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__type_support.h\n'}
+[33.038245] (-) TimerEvent: {}
+[33.039295] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/marker_pose.h\n'}
+[33.047575] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[33.056593] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/library_path.sh\n'}
+[33.065422] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/library_path.dsv\n'}
+[33.076527] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__rosidl_typesupport_fastrtps_c.h\n'}
+[33.085155] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__rosidl_typesupport_fastrtps_c.h\n'}
+[33.093535] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__rosidl_typesupport_fastrtps_c.h\n'}
+[33.101726] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[33.111621] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__rosidl_typesupport_introspection_c.h\n'}
+[33.120056] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__rosidl_typesupport_introspection_c.h\n'}
+[33.128301] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__rosidl_typesupport_introspection_c.h\n'}
+[33.136479] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[33.138362] (-) TimerEvent: {}
+[33.146651] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/aruco_detection.hpp\n'}
+[33.155046] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/board_pose.hpp\n'}
+[33.163766] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__builder.hpp\n'}
+[33.172562] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__struct.hpp\n'}
+[33.181306] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__traits.hpp\n'}
+[33.189824] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__builder.hpp\n'}
+[33.198849] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__struct.hpp\n'}
+[33.207574] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__traits.hpp\n'}
+[33.215863] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__builder.hpp\n'}
+[33.224167] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__struct.hpp\n'}
+[33.232468] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__traits.hpp\n'}
+[33.238550] (-) TimerEvent: {}
+[33.240763] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/marker_pose.hpp\n'}
+[33.251367] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.260012] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.269183] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[33.280068] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[33.289810] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/aruco_detection__rosidl_typesupport_introspection_cpp.hpp\n'}
+[33.298394] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/board_pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[33.306589] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/include/aruco_opencv_msgs/aruco_opencv_msgs/msg/detail/marker_pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[33.315232] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/pythonpath.sh\n'}
+[33.323627] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/pythonpath.dsv\n'}
+[33.333145] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs-2.3.1-py3.6.egg-info/PKG-INFO\n'}
+[33.338717] (-) TimerEvent: {}
+[33.341628] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs-2.3.1-py3.6.egg-info/SOURCES.txt\n'}
+[33.350472] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs-2.3.1-py3.6.egg-info/dependency_links.txt\n'}
+[33.358819] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs-2.3.1-py3.6.egg-info/top_level.txt\n'}
+[33.370764] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/__init__.py\n'}
+[33.379322] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[33.387976] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[33.396325] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/_aruco_opencv_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[33.404888] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_c.cpython-36m-aarch64-linux-gnu.so\n'}
+[33.413340] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c.cpython-36m-aarch64-linux-gnu.so\n'}
+[33.421720] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_introspection_c.cpython-36m-aarch64-linux-gnu.so\n'}
+[33.430098] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/libaruco_opencv_msgs__rosidl_generator_py.so\n'}
+[33.438739] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/__init__.py\n'}
+[33.439406] (-) TimerEvent: {}
+[33.447322] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_aruco_detection.py\n'}
+[33.456319] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_aruco_detection_s.c\n'}
+[33.464424] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_board_pose.py\n'}
+[33.484781] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_board_pose_s.c\n'}
+[33.485539] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_marker_pose.py\n'}
+[33.490614] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_marker_pose_s.c\n'}
+[33.499930] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_fastrtps_c.cpython-36m-aarch64-linux-gnu.so\n'}
+[33.500976] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_introspection_c.cpython-36m-aarch64-linux-gnu.so\n'}
+[33.502077] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/aruco_opencv_msgs_s__rosidl_typesupport_c.cpython-36m-aarch64-linux-gnu.so\n'}
+[33.503123] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/ArucoDetection.idl\n'}
+[33.511827] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/BoardPose.idl\n'}
+[33.520783] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/MarkerPose.idl\n'}
+[33.529374] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/ArucoDetection.msg\n'}
+[33.537901] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/BoardPose.msg\n'}
+[33.539550] (-) TimerEvent: {}
+[33.547015] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/msg/MarkerPose.msg\n'}
+[33.556188] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/ament_index/resource_index/package_run_dependencies/aruco_opencv_msgs\n'}
+[33.565234] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/ament_index/resource_index/parent_prefix_path/aruco_opencv_msgs\n'}
+[33.575014] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/ament_prefix_path.sh\n'}
+[33.583790] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/ament_prefix_path.dsv\n'}
+[33.592680] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/path.sh\n'}
+[33.601103] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/environment/path.dsv\n'}
+[33.609523] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/local_setup.bash\n'}
+[33.618001] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/local_setup.sh\n'}
+[33.626746] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/local_setup.zsh\n'}
+[33.635501] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/local_setup.dsv\n'}
+[33.639790] (-) TimerEvent: {}
+[33.644234] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.dsv\n'}
+[33.653093] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/ament_index/resource_index/packages/aruco_opencv_msgs\n'}
+[33.662182] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[33.671160] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[33.680584] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[33.689322] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[33.697850] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[33.706465] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[33.715242] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[33.724114] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgsConfig.cmake\n'}
+[33.732385] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgsConfig-version.cmake\n'}
+[33.740026] (-) TimerEvent: {}
+[33.740917] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/package.xml\n'}
+[33.749419] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_generator_c.so\n'}
+[33.750978] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_generator_c.so" to ""\n'}
+[33.751709] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[33.752694] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[33.753184] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_introspection_c.so\n'}
+[33.754264] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[33.754843] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_c.so\n'}
+[33.756000] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_c.so" to ""\n'}
+[33.756850] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[33.758226] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[33.759110] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[33.760337] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[33.760906] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_cpp.so\n'}
+[33.761815] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[33.840245] (-) TimerEvent: {}
+[33.940973] (-) TimerEvent: {}
+[33.944002] (aruco_opencv_msgs) StdoutLine: {'line': b"Listing '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs'...\n"}
+[33.944751] (aruco_opencv_msgs) StdoutLine: {'line': b"Compiling '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/__init__.py'...\n"}
+[33.945352] (aruco_opencv_msgs) StdoutLine: {'line': b"Listing '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg'...\n"}
+[33.945934] (aruco_opencv_msgs) StdoutLine: {'line': b"Compiling '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/__init__.py'...\n"}
+[33.946631] (aruco_opencv_msgs) StdoutLine: {'line': b"Compiling '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_aruco_detection.py'...\n"}
+[33.947216] (aruco_opencv_msgs) StdoutLine: {'line': b"Compiling '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_board_pose.py'...\n"}
+[33.947778] (aruco_opencv_msgs) StdoutLine: {'line': b"Compiling '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages/aruco_opencv_msgs/msg/_marker_pose.py'...\n"}
+[33.965688] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_generator_py.so\n'}
+[33.967114] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/libaruco_opencv_msgs__rosidl_generator_py.so" to ""\n'}
+[33.967907] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_cExport.cmake\n'}
+[33.968461] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[33.969052] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[33.970010] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[33.970986] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[33.971796] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[33.972540] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_cExport.cmake\n'}
+[33.973264] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[33.974284] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_cppExport.cmake\n'}
+[33.974965] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[33.977748] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[33.978412] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[33.978915] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[33.979483] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[33.980040] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/aruco_opencv_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[33.980519] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_pyExport.cmake\n'}
+[33.980999] (aruco_opencv_msgs) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake/export_aruco_opencv_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[34.004439] (aruco_opencv_msgs) CommandEnded: {'returncode': 0}
+[34.046321] (-) TimerEvent: {}
+[34.162637] (-) TimerEvent: {}
+[34.263543] (-) TimerEvent: {}
+[34.365423] (-) TimerEvent: {}
+[34.466379] (-) TimerEvent: {}
+[34.567119] (-) TimerEvent: {}
+[34.667837] (-) TimerEvent: {}
+[34.768633] (-) TimerEvent: {}
+[34.874751] (-) TimerEvent: {}
+[34.985689] (-) TimerEvent: {}
+[35.087198] (aruco_opencv_msgs) JobEnded: {'identifier': 'aruco_opencv_msgs', 'rc': 0}
+[35.104889] (-) TimerEvent: {}
+[35.105266] (aruco_opencv) JobStarted: {'identifier': 'aruco_opencv'}
+[35.205304] (-) TimerEvent: {}
+[35.245841] (aruco_opencv) JobProgress: {'identifier': 'aruco_opencv', 'progress': 'cmake'}
+[35.250949] (aruco_opencv) Command: {'cmd': ['/usr/local/bin/cmake', '/home/jetbot/ece417/ws/src/ros_aruco_opencv/aruco_opencv', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/jetbot/ece417/ws/install/aruco_opencv'], 'cwd': '/home/jetbot/ece417/ws/build/aruco_opencv', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib:/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/aruco_opencv'), ('PYTHONPATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs:/home/jetbot/ece417/ws/install/gscam:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[35.305572] (-) TimerEvent: {}
+[35.406363] (-) TimerEvent: {}
+[35.507056] (-) TimerEvent: {}
+[35.595868] (aruco_opencv) StdoutLine: {'line': b'-- The C compiler identification is GNU 7.5.0\n'}
+[35.607297] (-) TimerEvent: {}
+[35.708048] (-) TimerEvent: {}
+[35.797430] (aruco_opencv) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 7.5.0\n'}
+[35.808328] (-) TimerEvent: {}
+[35.832309] (aruco_opencv) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[35.908633] (-) TimerEvent: {}
+[36.009440] (-) TimerEvent: {}
+[36.022228] (aruco_opencv) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[36.069667] (aruco_opencv) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[36.071271] (aruco_opencv) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[36.073191] (aruco_opencv) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[36.087832] (aruco_opencv) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[36.109674] (-) TimerEvent: {}
+[36.210495] (-) TimerEvent: {}
+[36.306417] (aruco_opencv) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[36.310621] (-) TimerEvent: {}
+[36.355503] (aruco_opencv) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[36.356876] (aruco_opencv) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[36.359135] (aruco_opencv) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[36.375204] (aruco_opencv) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.4 (/opt/ros/humble/install/share/ament_cmake/cmake)\n'}
+[36.410889] (-) TimerEvent: {}
+[36.511644] (-) TimerEvent: {}
+[36.612388] (-) TimerEvent: {}
+[36.713128] (-) TimerEvent: {}
+[36.813844] (-) TimerEvent: {}
+[36.914618] (-) TimerEvent: {}
+[37.015862] (-) TimerEvent: {}
+[37.116606] (-) TimerEvent: {}
+[37.217399] (-) TimerEvent: {}
+[37.318196] (-) TimerEvent: {}
+[37.418876] (-) TimerEvent: {}
+[37.519616] (-) TimerEvent: {}
+[37.620392] (-) TimerEvent: {}
+[37.721222] (-) TimerEvent: {}
+[37.822042] (-) TimerEvent: {}
+[37.922880] (-) TimerEvent: {}
+[38.023617] (-) TimerEvent: {}
+[38.124398] (-) TimerEvent: {}
+[38.225172] (-) TimerEvent: {}
+[38.325898] (-) TimerEvent: {}
+[38.426680] (-) TimerEvent: {}
+[38.527375] (-) TimerEvent: {}
+[38.628112] (-) TimerEvent: {}
+[38.728892] (-) TimerEvent: {}
+[38.829727] (-) TimerEvent: {}
+[38.930529] (-) TimerEvent: {}
+[39.031243] (-) TimerEvent: {}
+[39.132032] (-) TimerEvent: {}
+[39.232827] (-) TimerEvent: {}
+[39.333608] (-) TimerEvent: {}
+[39.434346] (-) TimerEvent: {}
+[39.535137] (-) TimerEvent: {}
+[39.635909] (-) TimerEvent: {}
+[39.736674] (-) TimerEvent: {}
+[39.837406] (-) TimerEvent: {}
+[39.938165] (-) TimerEvent: {}
+[40.038936] (-) TimerEvent: {}
+[40.139740] (-) TimerEvent: {}
+[40.240486] (-) TimerEvent: {}
+[40.341227] (-) TimerEvent: {}
+[40.442029] (-) TimerEvent: {}
+[40.542815] (-) TimerEvent: {}
+[40.643542] (-) TimerEvent: {}
+[40.744293] (-) TimerEvent: {}
+[40.845032] (-) TimerEvent: {}
+[40.945760] (-) TimerEvent: {}
+[41.046559] (-) TimerEvent: {}
+[41.147419] (-) TimerEvent: {}
+[41.248198] (-) TimerEvent: {}
+[41.348895] (-) TimerEvent: {}
+[41.449629] (-) TimerEvent: {}
+[41.550364] (-) TimerEvent: {}
+[41.651116] (-) TimerEvent: {}
+[41.654557] (aruco_opencv) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3.6 (found version "3.6.9") found components: Interpreter \n'}
+[41.751340] (-) TimerEvent: {}
+[41.852127] (-) TimerEvent: {}
+[41.952903] (-) TimerEvent: {}
+[42.053619] (-) TimerEvent: {}
+[42.113027] (aruco_opencv) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[42.153894] (-) TimerEvent: {}
+[42.254904] (-) TimerEvent: {}
+[42.289060] (aruco_opencv) StdoutLine: {'line': b'-- Found rclcpp: 16.0.4 (/opt/ros/humble/install/share/rclcpp/cmake)\n'}
+[42.355150] (-) TimerEvent: {}
+[42.456535] (-) TimerEvent: {}
+[42.557375] (-) TimerEvent: {}
+[42.568117] (aruco_opencv) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.4 (/opt/ros/humble/install/share/rosidl_generator_c/cmake)\n'}
+[42.603603] (aruco_opencv) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.4 (/opt/ros/humble/install/share/rosidl_adapter/cmake)\n'}
+[42.657269] (aruco_opencv) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.4 (/opt/ros/humble/install/share/rosidl_generator_cpp/cmake)\n'}
+[42.657947] (-) TimerEvent: {}
+[42.748284] (aruco_opencv) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[42.758280] (-) TimerEvent: {}
+[42.858974] (-) TimerEvent: {}
+[42.879330] (aruco_opencv) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[42.959158] (-) TimerEvent: {}
+[43.059876] (-) TimerEvent: {}
+[43.160635] (-) TimerEvent: {}
+[43.261396] (-) TimerEvent: {}
+[43.362142] (-) TimerEvent: {}
+[43.363917] (aruco_opencv) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/install/share/rmw_implementation_cmake/cmake)\n'}
+[43.386592] (aruco_opencv) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/install/share/rmw_cyclonedds_cpp/cmake)\n'}
+[43.462262] (-) TimerEvent: {}
+[43.562977] (-) TimerEvent: {}
+[43.633594] (aruco_opencv) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[43.663197] (-) TimerEvent: {}
+[43.698692] (aruco_opencv) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[43.763414] (-) TimerEvent: {}
+[43.864330] (-) TimerEvent: {}
+[43.913860] (aruco_opencv) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[43.914819] (aruco_opencv) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[43.964574] (-) TimerEvent: {}
+[44.065322] (-) TimerEvent: {}
+[44.085853] (aruco_opencv) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[44.086922] (aruco_opencv) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[44.165564] (-) TimerEvent: {}
+[44.266416] (-) TimerEvent: {}
+[44.282065] (aruco_opencv) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[44.285834] (aruco_opencv) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[44.366599] (-) TimerEvent: {}
+[44.467311] (-) TimerEvent: {}
+[44.568128] (-) TimerEvent: {}
+[44.668883] (-) TimerEvent: {}
+[44.769667] (-) TimerEvent: {}
+[44.871330] (-) TimerEvent: {}
+[44.972056] (-) TimerEvent: {}
+[45.072800] (-) TimerEvent: {}
+[45.176000] (-) TimerEvent: {}
+[45.276776] (-) TimerEvent: {}
+[45.301469] (aruco_opencv) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.4 (/opt/ros/humble/install/share/rclcpp_components/cmake)\n'}
+[45.376967] (-) TimerEvent: {}
+[45.477727] (-) TimerEvent: {}
+[45.578614] (-) TimerEvent: {}
+[45.679447] (-) TimerEvent: {}
+[45.702890] (aruco_opencv) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 16.0.4 (/opt/ros/humble/install/share/rclcpp_lifecycle/cmake)\n'}
+[45.779631] (-) TimerEvent: {}
+[45.880406] (-) TimerEvent: {}
+[45.975747] (aruco_opencv) StdoutLine: {'line': b'-- Found aruco_opencv_msgs: 2.3.1 (/home/jetbot/ece417/ws/install/aruco_opencv_msgs/share/aruco_opencv_msgs/cmake)\n'}
+[45.980553] (-) TimerEvent: {}
+[46.081227] (-) TimerEvent: {}
+[46.181953] (-) TimerEvent: {}
+[46.282742] (-) TimerEvent: {}
+[46.383526] (-) TimerEvent: {}
+[46.484354] (-) TimerEvent: {}
+[46.585307] (-) TimerEvent: {}
+[46.686036] (-) TimerEvent: {}
+[46.701996] (aruco_opencv) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/install/share/cv_bridge/cmake)\n'}
+[46.786342] (-) TimerEvent: {}
+[46.828666] (aruco_opencv) StdoutLine: {'line': b'-- Found CUDA: /usr/local/cuda (found suitable exact version "10.2") \n'}
+[46.886574] (-) TimerEvent: {}
+[46.987343] (-) TimerEvent: {}
+[47.088116] (-) TimerEvent: {}
+[47.188882] (-) TimerEvent: {}
+[47.289642] (-) TimerEvent: {}
+[47.390424] (-) TimerEvent: {}
+[47.472385] (aruco_opencv) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.2 (/opt/ros/humble/install/share/tf2_ros/cmake)\n'}
+[47.490655] (-) TimerEvent: {}
+[47.591404] (-) TimerEvent: {}
+[47.692254] (-) TimerEvent: {}
+[47.793111] (-) TimerEvent: {}
+[47.894033] (-) TimerEvent: {}
+[47.994847] (-) TimerEvent: {}
+[48.095544] (-) TimerEvent: {}
+[48.196299] (-) TimerEvent: {}
+[48.297062] (-) TimerEvent: {}
+[48.398018] (-) TimerEvent: {}
+[48.498838] (-) TimerEvent: {}
+[48.599542] (-) TimerEvent: {}
+[48.700328] (-) TimerEvent: {}
+[48.801158] (-) TimerEvent: {}
+[48.901980] (-) TimerEvent: {}
+[49.002947] (-) TimerEvent: {}
+[49.103838] (-) TimerEvent: {}
+[49.170284] (aruco_opencv) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.2 (/opt/ros/humble/install/share/tf2_geometry_msgs/cmake)\n'}
+[49.204074] (-) TimerEvent: {}
+[49.253057] (aruco_opencv) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/install/share/eigen3_cmake_module/cmake)\n'}
+[49.261653] (aruco_opencv) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.3.4") \n'}
+[49.262510] (aruco_opencv) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[49.304357] (-) TimerEvent: {}
+[49.329131] (aruco_opencv) StdoutLine: {'line': b'-- Found image_transport: 3.1.5 (/opt/ros/humble/install/share/image_transport/cmake)\n'}
+[49.404595] (-) TimerEvent: {}
+[49.504748] (aruco_opencv) StdoutLine: {'line': b'-- Found OpenCV: /usr (found suitable version "4.5.0", minimum required is "4.5.0") found components: aruco \n'}
+[49.505443] (-) TimerEvent: {}
+[49.561409] (aruco_opencv) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.6 (/opt/ros/humble/install/share/ament_lint_auto/cmake)\n'}
+[49.605740] (-) TimerEvent: {}
+[49.706480] (-) TimerEvent: {}
+[49.807248] (-) TimerEvent: {}
+[49.907963] (-) TimerEvent: {}
+[50.008797] (-) TimerEvent: {}
+[50.109704] (-) TimerEvent: {}
+[50.140726] (aruco_opencv) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[50.148963] (aruco_opencv) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[50.149546] (aruco_opencv) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[50.152837] (aruco_opencv) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[50.161128] (aruco_opencv) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[50.161804] (aruco_opencv) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[50.164918] (aruco_opencv) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[50.173548] (aruco_opencv) StdoutLine: {'line': b'-- Configuring done (14.7s)\n'}
+[50.209950] (-) TimerEvent: {}
+[50.308489] (aruco_opencv) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[50.310185] (-) TimerEvent: {}
+[50.320456] (aruco_opencv) StdoutLine: {'line': b'-- Build files have been written to: /home/jetbot/ece417/ws/build/aruco_opencv\n'}
+[50.392144] (aruco_opencv) CommandEnded: {'returncode': 0}
+[50.394753] (aruco_opencv) JobProgress: {'identifier': 'aruco_opencv', 'progress': 'build'}
+[50.396126] (aruco_opencv) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/jetbot/ece417/ws/build/aruco_opencv', '--', '-j4', '-l4'], 'cwd': '/home/jetbot/ece417/ws/build/aruco_opencv', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib:/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/aruco_opencv'), ('PYTHONPATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs:/home/jetbot/ece417/ws/install/gscam:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[50.410986] (-) TimerEvent: {}
+[50.511877] (-) TimerEvent: {}
+[50.612828] (-) TimerEvent: {}
+[50.667493] (aruco_opencv) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv.dir/src/aruco_tracker.cpp.o\x1b[0m\n'}
+[50.668379] (aruco_opencv) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/aruco_tracker.dir/rclcpp_components/node_main_aruco_tracker.cpp.o\x1b[0m\n'}
+[50.670500] (aruco_opencv) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/aruco_opencv.dir/src/utils.cpp.o\x1b[0m\n'}
+[50.671752] (aruco_opencv) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/aruco_tracker_autostart.dir/rclcpp_components/node_main_aruco_tracker_autostart.cpp.o\x1b[0m\n'}
+[50.723051] (-) TimerEvent: {}
+[50.824722] (-) TimerEvent: {}
+[50.925605] (-) TimerEvent: {}
+[51.027906] (-) TimerEvent: {}
+[51.128753] (-) TimerEvent: {}
+[51.229686] (-) TimerEvent: {}
+[51.331886] (-) TimerEvent: {}
+[51.433800] (-) TimerEvent: {}
+[51.535694] (-) TimerEvent: {}
+[51.636613] (-) TimerEvent: {}
+[51.737374] (-) TimerEvent: {}
+[51.838619] (-) TimerEvent: {}
+[51.941787] (-) TimerEvent: {}
+[52.042936] (-) TimerEvent: {}
+[52.143791] (-) TimerEvent: {}
+[52.245864] (-) TimerEvent: {}
+[52.348116] (-) TimerEvent: {}
+[52.450450] (-) TimerEvent: {}
+[52.552869] (-) TimerEvent: {}
+[52.659578] (-) TimerEvent: {}
+[52.762470] (-) TimerEvent: {}
+[52.863941] (-) TimerEvent: {}
+[52.967135] (-) TimerEvent: {}
+[53.069670] (-) TimerEvent: {}
+[53.170834] (-) TimerEvent: {}
+[53.273263] (-) TimerEvent: {}
+[53.374431] (-) TimerEvent: {}
+[53.476112] (-) TimerEvent: {}
+[53.576945] (-) TimerEvent: {}
+[53.677827] (-) TimerEvent: {}
+[53.778920] (-) TimerEvent: {}
+[53.879894] (-) TimerEvent: {}
+[53.980914] (-) TimerEvent: {}
+[54.083498] (-) TimerEvent: {}
+[54.185925] (-) TimerEvent: {}
+[54.288239] (-) TimerEvent: {}
+[54.390782] (-) TimerEvent: {}
+[54.493281] (-) TimerEvent: {}
+[54.594212] (-) TimerEvent: {}
+[54.695443] (-) TimerEvent: {}
+[54.797078] (-) TimerEvent: {}
+[54.899057] (-) TimerEvent: {}
+[54.999913] (-) TimerEvent: {}
+[55.100827] (-) TimerEvent: {}
+[55.201723] (-) TimerEvent: {}
+[55.304017] (-) TimerEvent: {}
+[55.406596] (-) TimerEvent: {}
+[55.509150] (-) TimerEvent: {}
+[55.610594] (-) TimerEvent: {}
+[55.711496] (-) TimerEvent: {}
+[55.812523] (-) TimerEvent: {}
+[55.915506] (-) TimerEvent: {}
+[56.018070] (-) TimerEvent: {}
+[56.120996] (-) TimerEvent: {}
+[56.231473] (-) TimerEvent: {}
+[56.333769] (-) TimerEvent: {}
+[56.435434] (-) TimerEvent: {}
+[56.537534] (-) TimerEvent: {}
+[56.639078] (-) TimerEvent: {}
+[56.740774] (-) TimerEvent: {}
+[56.843362] (-) TimerEvent: {}
+[56.944996] (-) TimerEvent: {}
+[57.046024] (-) TimerEvent: {}
+[57.148593] (-) TimerEvent: {}
+[57.249566] (-) TimerEvent: {}
+[57.351270] (-) TimerEvent: {}
+[57.453745] (-) TimerEvent: {}
+[57.556214] (-) TimerEvent: {}
+[57.657101] (-) TimerEvent: {}
+[57.759088] (-) TimerEvent: {}
+[57.861516] (-) TimerEvent: {}
+[57.963808] (-) TimerEvent: {}
+[58.066305] (-) TimerEvent: {}
+[58.168212] (-) TimerEvent: {}
+[58.271493] (-) TimerEvent: {}
+[58.374757] (-) TimerEvent: {}
+[58.476998] (-) TimerEvent: {}
+[58.578574] (-) TimerEvent: {}
+[58.680570] (-) TimerEvent: {}
+[58.782500] (-) TimerEvent: {}
+[58.884527] (-) TimerEvent: {}
+[58.987235] (-) TimerEvent: {}
+[59.088098] (-) TimerEvent: {}
+[59.190160] (-) TimerEvent: {}
+[59.298321] (-) TimerEvent: {}
+[59.399200] (-) TimerEvent: {}
+[59.500083] (-) TimerEvent: {}
+[59.600975] (-) TimerEvent: {}
+[59.701848] (-) TimerEvent: {}
+[59.802780] (-) TimerEvent: {}
+[59.906712] (-) TimerEvent: {}
+[60.007692] (-) TimerEvent: {}
+[60.108576] (-) TimerEvent: {}
+[60.209467] (-) TimerEvent: {}
+[60.310381] (-) TimerEvent: {}
+[60.415708] (-) TimerEvent: {}
+[60.516736] (-) TimerEvent: {}
+[60.618991] (-) TimerEvent: {}
+[60.719880] (-) TimerEvent: {}
+[60.821810] (-) TimerEvent: {}
+[60.924588] (-) TimerEvent: {}
+[61.027217] (-) TimerEvent: {}
+[61.129816] (-) TimerEvent: {}
+[61.230713] (-) TimerEvent: {}
+[61.332426] (-) TimerEvent: {}
+[61.433838] (-) TimerEvent: {}
+[61.536353] (-) TimerEvent: {}
+[61.638455] (-) TimerEvent: {}
+[61.740874] (-) TimerEvent: {}
+[61.841856] (-) TimerEvent: {}
+[61.943787] (-) TimerEvent: {}
+[62.045132] (-) TimerEvent: {}
+[62.146511] (-) TimerEvent: {}
+[62.247409] (-) TimerEvent: {}
+[62.349403] (-) TimerEvent: {}
+[62.450276] (-) TimerEvent: {}
+[62.551123] (-) TimerEvent: {}
+[62.651990] (-) TimerEvent: {}
+[62.756140] (-) TimerEvent: {}
+[62.874417] (-) TimerEvent: {}
+[62.975341] (-) TimerEvent: {}
+[63.078423] (-) TimerEvent: {}
+[63.179258] (-) TimerEvent: {}
+[63.282582] (-) TimerEvent: {}
+[63.384191] (-) TimerEvent: {}
+[63.486848] (-) TimerEvent: {}
+[63.589573] (-) TimerEvent: {}
+[63.692544] (-) TimerEvent: {}
+[63.795198] (-) TimerEvent: {}
+[63.896606] (-) TimerEvent: {}
+[63.998359] (-) TimerEvent: {}
+[64.101104] (-) TimerEvent: {}
+[64.203570] (-) TimerEvent: {}
+[64.306073] (-) TimerEvent: {}
+[64.408653] (-) TimerEvent: {}
+[64.511190] (-) TimerEvent: {}
+[64.613818] (-) TimerEvent: {}
+[64.716010] (-) TimerEvent: {}
+[64.817513] (-) TimerEvent: {}
+[64.919465] (-) TimerEvent: {}
+[65.021328] (-) TimerEvent: {}
+[65.122256] (-) TimerEvent: {}
+[65.225234] (-) TimerEvent: {}
+[65.326138] (-) TimerEvent: {}
+[65.433617] (-) TimerEvent: {}
+[65.536269] (-) TimerEvent: {}
+[65.639208] (-) TimerEvent: {}
+[65.741675] (-) TimerEvent: {}
+[65.843929] (-) TimerEvent: {}
+[65.946202] (-) TimerEvent: {}
+[66.048413] (-) TimerEvent: {}
+[66.149389] (-) TimerEvent: {}
+[66.251617] (-) TimerEvent: {}
+[66.354377] (-) TimerEvent: {}
+[66.457289] (-) TimerEvent: {}
+[66.558492] (-) TimerEvent: {}
+[66.660986] (-) TimerEvent: {}
+[66.763434] (-) TimerEvent: {}
+[66.865013] (-) TimerEvent: {}
+[66.967100] (-) TimerEvent: {}
+[67.067975] (-) TimerEvent: {}
+[67.169681] (-) TimerEvent: {}
+[67.272591] (-) TimerEvent: {}
+[67.374877] (-) TimerEvent: {}
+[67.477237] (-) TimerEvent: {}
+[67.579491] (-) TimerEvent: {}
+[67.680766] (-) TimerEvent: {}
+[67.782860] (-) TimerEvent: {}
+[67.885354] (-) TimerEvent: {}
+[67.987853] (-) TimerEvent: {}
+[68.089536] (-) TimerEvent: {}
+[68.191956] (-) TimerEvent: {}
+[68.292849] (-) TimerEvent: {}
+[68.393792] (-) TimerEvent: {}
+[68.494853] (-) TimerEvent: {}
+[68.596120] (-) TimerEvent: {}
+[68.698630] (-) TimerEvent: {}
+[68.801116] (-) TimerEvent: {}
+[68.903034] (-) TimerEvent: {}
+[69.005543] (-) TimerEvent: {}
+[69.108063] (-) TimerEvent: {}
+[69.210734] (-) TimerEvent: {}
+[69.313212] (-) TimerEvent: {}
+[69.415731] (-) TimerEvent: {}
+[69.518358] (-) TimerEvent: {}
+[69.619228] (-) TimerEvent: {}
+[69.721560] (-) TimerEvent: {}
+[69.830476] (-) TimerEvent: {}
+[69.933178] (-) TimerEvent: {}
+[70.034063] (-) TimerEvent: {}
+[70.135757] (-) TimerEvent: {}
+[70.238637] (-) TimerEvent: {}
+[70.341353] (-) TimerEvent: {}
+[70.442279] (-) TimerEvent: {}
+[70.544858] (-) TimerEvent: {}
+[70.646195] (-) TimerEvent: {}
+[70.748461] (-) TimerEvent: {}
+[70.850770] (-) TimerEvent: {}
+[70.952754] (-) TimerEvent: {}
+[71.053974] (-) TimerEvent: {}
+[71.162295] (-) TimerEvent: {}
+[71.263128] (-) TimerEvent: {}
+[71.364265] (-) TimerEvent: {}
+[71.366781] (aruco_opencv) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX executable aruco_tracker_autostart\x1b[0m\n'}
+[71.464755] (-) TimerEvent: {}
+[71.567141] (-) TimerEvent: {}
+[71.669244] (-) TimerEvent: {}
+[71.773275] (-) TimerEvent: {}
+[71.879738] (-) TimerEvent: {}
+[71.920712] (aruco_opencv) StdoutLine: {'line': b'[ 85%] \x1b[32m\x1b[1mLinking CXX executable aruco_tracker\x1b[0m\n'}
+[71.979957] (-) TimerEvent: {}
+[72.082639] (-) TimerEvent: {}
+[72.173509] (aruco_opencv) StdoutLine: {'line': b'[ 85%] Built target aruco_tracker_autostart\n'}
+[72.182842] (-) TimerEvent: {}
+[72.285216] (-) TimerEvent: {}
+[72.387089] (-) TimerEvent: {}
+[72.487917] (-) TimerEvent: {}
+[72.506458] (aruco_opencv) StdoutLine: {'line': b'[ 85%] Built target aruco_tracker\n'}
+[72.588161] (-) TimerEvent: {}
+[72.688999] (-) TimerEvent: {}
+[72.790072] (-) TimerEvent: {}
+[72.890861] (-) TimerEvent: {}
+[72.991603] (-) TimerEvent: {}
+[73.092345] (-) TimerEvent: {}
+[73.193140] (-) TimerEvent: {}
+[73.294001] (-) TimerEvent: {}
+[73.394808] (-) TimerEvent: {}
+[73.495602] (-) TimerEvent: {}
+[73.596339] (-) TimerEvent: {}
+[73.697157] (-) TimerEvent: {}
+[73.797974] (-) TimerEvent: {}
+[73.898873] (-) TimerEvent: {}
+[73.999635] (-) TimerEvent: {}
+[74.100502] (-) TimerEvent: {}
+[74.201314] (-) TimerEvent: {}
+[74.302246] (-) TimerEvent: {}
+[74.403105] (-) TimerEvent: {}
+[74.503957] (-) TimerEvent: {}
+[74.604776] (-) TimerEvent: {}
+[74.705645] (-) TimerEvent: {}
+[74.806566] (-) TimerEvent: {}
+[74.907370] (-) TimerEvent: {}
+[75.008119] (-) TimerEvent: {}
+[75.108982] (-) TimerEvent: {}
+[75.209850] (-) TimerEvent: {}
+[75.310728] (-) TimerEvent: {}
+[75.411538] (-) TimerEvent: {}
+[75.513920] (-) TimerEvent: {}
+[75.614879] (-) TimerEvent: {}
+[75.715689] (-) TimerEvent: {}
+[75.816498] (-) TimerEvent: {}
+[75.917309] (-) TimerEvent: {}
+[76.018203] (-) TimerEvent: {}
+[76.119005] (-) TimerEvent: {}
+[76.219808] (-) TimerEvent: {}
+[76.320676] (-) TimerEvent: {}
+[76.421483] (-) TimerEvent: {}
+[76.522308] (-) TimerEvent: {}
+[76.623159] (-) TimerEvent: {}
+[76.724027] (-) TimerEvent: {}
+[76.824996] (-) TimerEvent: {}
+[76.926021] (-) TimerEvent: {}
+[77.026832] (-) TimerEvent: {}
+[77.127570] (-) TimerEvent: {}
+[77.228432] (-) TimerEvent: {}
+[77.329321] (-) TimerEvent: {}
+[77.430210] (-) TimerEvent: {}
+[77.530948] (-) TimerEvent: {}
+[77.631684] (-) TimerEvent: {}
+[77.732551] (-) TimerEvent: {}
+[77.833415] (-) TimerEvent: {}
+[77.934333] (-) TimerEvent: {}
+[78.035158] (-) TimerEvent: {}
+[78.136022] (-) TimerEvent: {}
+[78.236983] (-) TimerEvent: {}
+[78.337843] (-) TimerEvent: {}
+[78.438725] (-) TimerEvent: {}
+[78.539541] (-) TimerEvent: {}
+[78.640357] (-) TimerEvent: {}
+[78.741169] (-) TimerEvent: {}
+[78.841990] (-) TimerEvent: {}
+[78.942872] (-) TimerEvent: {}
+[79.043625] (-) TimerEvent: {}
+[79.144558] (-) TimerEvent: {}
+[79.245493] (-) TimerEvent: {}
+[79.346349] (-) TimerEvent: {}
+[79.447103] (-) TimerEvent: {}
+[79.547961] (-) TimerEvent: {}
+[79.648781] (-) TimerEvent: {}
+[79.749682] (-) TimerEvent: {}
+[79.850555] (-) TimerEvent: {}
+[79.951433] (-) TimerEvent: {}
+[80.052234] (-) TimerEvent: {}
+[80.153164] (-) TimerEvent: {}
+[80.254038] (-) TimerEvent: {}
+[80.354846] (-) TimerEvent: {}
+[80.456321] (-) TimerEvent: {}
+[80.557141] (-) TimerEvent: {}
+[80.659271] (-) TimerEvent: {}
+[80.760086] (-) TimerEvent: {}
+[80.860905] (-) TimerEvent: {}
+[80.961977] (-) TimerEvent: {}
+[81.062808] (-) TimerEvent: {}
+[81.163565] (-) TimerEvent: {}
+[81.264311] (-) TimerEvent: {}
+[81.365180] (-) TimerEvent: {}
+[81.465993] (-) TimerEvent: {}
+[81.566811] (-) TimerEvent: {}
+[81.667564] (-) TimerEvent: {}
+[81.768368] (-) TimerEvent: {}
+[81.869118] (-) TimerEvent: {}
+[81.970054] (-) TimerEvent: {}
+[82.070983] (-) TimerEvent: {}
+[82.171802] (-) TimerEvent: {}
+[82.272652] (-) TimerEvent: {}
+[82.373588] (-) TimerEvent: {}
+[82.474403] (-) TimerEvent: {}
+[82.575165] (-) TimerEvent: {}
+[82.675931] (-) TimerEvent: {}
+[82.776723] (-) TimerEvent: {}
+[82.877582] (-) TimerEvent: {}
+[82.978386] (-) TimerEvent: {}
+[83.079898] (-) TimerEvent: {}
+[83.180671] (-) TimerEvent: {}
+[83.281438] (-) TimerEvent: {}
+[83.382289] (-) TimerEvent: {}
+[83.492444] (-) TimerEvent: {}
+[83.593389] (-) TimerEvent: {}
+[83.694652] (-) TimerEvent: {}
+[83.795390] (-) TimerEvent: {}
+[83.896203] (-) TimerEvent: {}
+[83.997055] (-) TimerEvent: {}
+[84.097904] (-) TimerEvent: {}
+[84.198712] (-) TimerEvent: {}
+[84.299472] (-) TimerEvent: {}
+[84.400342] (-) TimerEvent: {}
+[84.501210] (-) TimerEvent: {}
+[84.602216] (-) TimerEvent: {}
+[84.703281] (-) TimerEvent: {}
+[84.804047] (-) TimerEvent: {}
+[84.904795] (-) TimerEvent: {}
+[85.005742] (-) TimerEvent: {}
+[85.106620] (-) TimerEvent: {}
+[85.207429] (-) TimerEvent: {}
+[85.308255] (-) TimerEvent: {}
+[85.409057] (-) TimerEvent: {}
+[85.509907] (-) TimerEvent: {}
+[85.610841] (-) TimerEvent: {}
+[85.711662] (-) TimerEvent: {}
+[85.812514] (-) TimerEvent: {}
+[85.913337] (-) TimerEvent: {}
+[86.014209] (-) TimerEvent: {}
+[86.115419] (-) TimerEvent: {}
+[86.216227] (-) TimerEvent: {}
+[86.317051] (-) TimerEvent: {}
+[86.418327] (-) TimerEvent: {}
+[86.519081] (-) TimerEvent: {}
+[86.619875] (-) TimerEvent: {}
+[86.720677] (-) TimerEvent: {}
+[86.821489] (-) TimerEvent: {}
+[86.922322] (-) TimerEvent: {}
+[87.023084] (-) TimerEvent: {}
+[87.123938] (-) TimerEvent: {}
+[87.224787] (-) TimerEvent: {}
+[87.325631] (-) TimerEvent: {}
+[87.426638] (-) TimerEvent: {}
+[87.527435] (-) TimerEvent: {}
+[87.628276] (-) TimerEvent: {}
+[87.729209] (-) TimerEvent: {}
+[87.830092] (-) TimerEvent: {}
+[87.930902] (-) TimerEvent: {}
+[88.031766] (-) TimerEvent: {}
+[88.132626] (-) TimerEvent: {}
+[88.233439] (-) TimerEvent: {}
+[88.334296] (-) TimerEvent: {}
+[88.435104] (-) TimerEvent: {}
+[88.536002] (-) TimerEvent: {}
+[88.636798] (-) TimerEvent: {}
+[88.737847] (-) TimerEvent: {}
+[88.839122] (-) TimerEvent: {}
+[88.939979] (-) TimerEvent: {}
+[89.040954] (-) TimerEvent: {}
+[89.141876] (-) TimerEvent: {}
+[89.242807] (-) TimerEvent: {}
+[89.343705] (-) TimerEvent: {}
+[89.444533] (-) TimerEvent: {}
+[89.545356] (-) TimerEvent: {}
+[89.646224] (-) TimerEvent: {}
+[89.746975] (-) TimerEvent: {}
+[89.847782] (-) TimerEvent: {}
+[89.948587] (-) TimerEvent: {}
+[90.049406] (-) TimerEvent: {}
+[90.150275] (-) TimerEvent: {}
+[90.251063] (-) TimerEvent: {}
+[90.351881] (-) TimerEvent: {}
+[90.452749] (-) TimerEvent: {}
+[90.553552] (-) TimerEvent: {}
+[90.654356] (-) TimerEvent: {}
+[90.755178] (-) TimerEvent: {}
+[90.856087] (-) TimerEvent: {}
+[90.956893] (-) TimerEvent: {}
+[91.057684] (-) TimerEvent: {}
+[91.158679] (-) TimerEvent: {}
+[91.259402] (-) TimerEvent: {}
+[91.360169] (-) TimerEvent: {}
+[91.460941] (-) TimerEvent: {}
+[91.561725] (-) TimerEvent: {}
+[91.662543] (-) TimerEvent: {}
+[91.763318] (-) TimerEvent: {}
+[91.864178] (-) TimerEvent: {}
+[91.964976] (-) TimerEvent: {}
+[92.065755] (-) TimerEvent: {}
+[92.166558] (-) TimerEvent: {}
+[92.267287] (-) TimerEvent: {}
+[92.368081] (-) TimerEvent: {}
+[92.468884] (-) TimerEvent: {}
+[92.569758] (-) TimerEvent: {}
+[92.670672] (-) TimerEvent: {}
+[92.772412] (-) TimerEvent: {}
+[92.873266] (-) TimerEvent: {}
+[92.974058] (-) TimerEvent: {}
+[93.074929] (-) TimerEvent: {}
+[93.175697] (-) TimerEvent: {}
+[93.276505] (-) TimerEvent: {}
+[93.377413] (-) TimerEvent: {}
+[93.478336] (-) TimerEvent: {}
+[93.579244] (-) TimerEvent: {}
+[93.680027] (-) TimerEvent: {}
+[93.780795] (-) TimerEvent: {}
+[93.881608] (-) TimerEvent: {}
+[93.982537] (-) TimerEvent: {}
+[94.083292] (-) TimerEvent: {}
+[94.184043] (-) TimerEvent: {}
+[94.284812] (-) TimerEvent: {}
+[94.385687] (-) TimerEvent: {}
+[94.488358] (-) TimerEvent: {}
+[94.589209] (-) TimerEvent: {}
+[94.690024] (-) TimerEvent: {}
+[94.790790] (-) TimerEvent: {}
+[94.891585] (-) TimerEvent: {}
+[94.992389] (-) TimerEvent: {}
+[95.093196] (-) TimerEvent: {}
+[95.194012] (-) TimerEvent: {}
+[95.294885] (-) TimerEvent: {}
+[95.395674] (-) TimerEvent: {}
+[95.496493] (-) TimerEvent: {}
+[95.597384] (-) TimerEvent: {}
+[95.702350] (-) TimerEvent: {}
+[95.803153] (-) TimerEvent: {}
+[95.904015] (-) TimerEvent: {}
+[96.004881] (-) TimerEvent: {}
+[96.106968] (-) TimerEvent: {}
+[96.207855] (-) TimerEvent: {}
+[96.308607] (-) TimerEvent: {}
+[96.409362] (-) TimerEvent: {}
+[96.510271] (-) TimerEvent: {}
+[96.611112] (-) TimerEvent: {}
+[96.711924] (-) TimerEvent: {}
+[96.812805] (-) TimerEvent: {}
+[96.913677] (-) TimerEvent: {}
+[97.014799] (-) TimerEvent: {}
+[97.115595] (-) TimerEvent: {}
+[97.216469] (-) TimerEvent: {}
+[97.317311] (-) TimerEvent: {}
+[97.418229] (-) TimerEvent: {}
+[97.519315] (-) TimerEvent: {}
+[97.620173] (-) TimerEvent: {}
+[97.720975] (-) TimerEvent: {}
+[97.821792] (-) TimerEvent: {}
+[97.922692] (-) TimerEvent: {}
+[98.023594] (-) TimerEvent: {}
+[98.124639] (-) TimerEvent: {}
+[98.225529] (-) TimerEvent: {}
+[98.326434] (-) TimerEvent: {}
+[98.427262] (-) TimerEvent: {}
+[98.528060] (-) TimerEvent: {}
+[98.628905] (-) TimerEvent: {}
+[98.729842] (-) TimerEvent: {}
+[98.830722] (-) TimerEvent: {}
+[98.931524] (-) TimerEvent: {}
+[99.032330] (-) TimerEvent: {}
+[99.133215] (-) TimerEvent: {}
+[99.234689] (-) TimerEvent: {}
+[99.335615] (-) TimerEvent: {}
+[99.436552] (-) TimerEvent: {}
+[99.537452] (-) TimerEvent: {}
+[99.638293] (-) TimerEvent: {}
+[99.739078] (-) TimerEvent: {}
+[99.839879] (-) TimerEvent: {}
+[99.940835] (-) TimerEvent: {}
+[100.041634] (-) TimerEvent: {}
+[100.142483] (-) TimerEvent: {}
+[100.243270] (-) TimerEvent: {}
+[100.344072] (-) TimerEvent: {}
+[100.444882] (-) TimerEvent: {}
+[100.545686] (-) TimerEvent: {}
+[100.646542] (-) TimerEvent: {}
+[100.747343] (-) TimerEvent: {}
+[100.848138] (-) TimerEvent: {}
+[100.948966] (-) TimerEvent: {}
+[101.049833] (-) TimerEvent: {}
+[101.150700] (-) TimerEvent: {}
+[101.253141] (-) TimerEvent: {}
+[101.353980] (-) TimerEvent: {}
+[101.454847] (-) TimerEvent: {}
+[101.556572] (-) TimerEvent: {}
+[101.657365] (-) TimerEvent: {}
+[101.758169] (-) TimerEvent: {}
+[101.858921] (-) TimerEvent: {}
+[101.959727] (-) TimerEvent: {}
+[102.060524] (-) TimerEvent: {}
+[102.161321] (-) TimerEvent: {}
+[102.262134] (-) TimerEvent: {}
+[102.362904] (-) TimerEvent: {}
+[102.463700] (-) TimerEvent: {}
+[102.564583] (-) TimerEvent: {}
+[102.666278] (-) TimerEvent: {}
+[102.767019] (-) TimerEvent: {}
+[102.867748] (-) TimerEvent: {}
+[102.968530] (-) TimerEvent: {}
+[103.069467] (-) TimerEvent: {}
+[103.170315] (-) TimerEvent: {}
+[103.271123] (-) TimerEvent: {}
+[103.371928] (-) TimerEvent: {}
+[103.472697] (-) TimerEvent: {}
+[103.573546] (-) TimerEvent: {}
+[103.674994] (-) TimerEvent: {}
+[103.781110] (-) TimerEvent: {}
+[103.881952] (-) TimerEvent: {}
+[103.982952] (-) TimerEvent: {}
+[104.083742] (-) TimerEvent: {}
+[104.184557] (-) TimerEvent: {}
+[104.285388] (-) TimerEvent: {}
+[104.386214] (-) TimerEvent: {}
+[104.486998] (-) TimerEvent: {}
+[104.587725] (-) TimerEvent: {}
+[104.688523] (-) TimerEvent: {}
+[104.789357] (-) TimerEvent: {}
+[104.890315] (-) TimerEvent: {}
+[104.991150] (-) TimerEvent: {}
+[105.091996] (-) TimerEvent: {}
+[105.192807] (-) TimerEvent: {}
+[105.293641] (-) TimerEvent: {}
+[105.394674] (-) TimerEvent: {}
+[105.495464] (-) TimerEvent: {}
+[105.596248] (-) TimerEvent: {}
+[105.697080] (-) TimerEvent: {}
+[105.797909] (-) TimerEvent: {}
+[105.898704] (-) TimerEvent: {}
+[105.999630] (-) TimerEvent: {}
+[106.100417] (-) TimerEvent: {}
+[106.201202] (-) TimerEvent: {}
+[106.301983] (-) TimerEvent: {}
+[106.402855] (-) TimerEvent: {}
+[106.503652] (-) TimerEvent: {}
+[106.604461] (-) TimerEvent: {}
+[106.705423] (-) TimerEvent: {}
+[106.806257] (-) TimerEvent: {}
+[106.907062] (-) TimerEvent: {}
+[107.007788] (-) TimerEvent: {}
+[107.108774] (-) TimerEvent: {}
+[107.209712] (-) TimerEvent: {}
+[107.310618] (-) TimerEvent: {}
+[107.411450] (-) TimerEvent: {}
+[107.512245] (-) TimerEvent: {}
+[107.613102] (-) TimerEvent: {}
+[107.713960] (-) TimerEvent: {}
+[107.814919] (-) TimerEvent: {}
+[107.915714] (-) TimerEvent: {}
+[108.017406] (-) TimerEvent: {}
+[108.118905] (-) TimerEvent: {}
+[108.219703] (-) TimerEvent: {}
+[108.320501] (-) TimerEvent: {}
+[108.421296] (-) TimerEvent: {}
+[108.522161] (-) TimerEvent: {}
+[108.622935] (-) TimerEvent: {}
+[108.723725] (-) TimerEvent: {}
+[108.824573] (-) TimerEvent: {}
+[108.925462] (-) TimerEvent: {}
+[109.026330] (-) TimerEvent: {}
+[109.127117] (-) TimerEvent: {}
+[109.227902] (-) TimerEvent: {}
+[109.328832] (-) TimerEvent: {}
+[109.430991] (-) TimerEvent: {}
+[109.531898] (-) TimerEvent: {}
+[109.632693] (-) TimerEvent: {}
+[109.733475] (-) TimerEvent: {}
+[109.834314] (-) TimerEvent: {}
+[109.935098] (-) TimerEvent: {}
+[110.035883] (-) TimerEvent: {}
+[110.136726] (-) TimerEvent: {}
+[110.237520] (-) TimerEvent: {}
+[110.338298] (-) TimerEvent: {}
+[110.439174] (-) TimerEvent: {}
+[110.540078] (-) TimerEvent: {}
+[110.640887] (-) TimerEvent: {}
+[110.741751] (-) TimerEvent: {}
+[110.842600] (-) TimerEvent: {}
+[110.943948] (-) TimerEvent: {}
+[111.044787] (-) TimerEvent: {}
+[111.145552] (-) TimerEvent: {}
+[111.246477] (-) TimerEvent: {}
+[111.347435] (-) TimerEvent: {}
+[111.448287] (-) TimerEvent: {}
+[111.549132] (-) TimerEvent: {}
+[111.649925] (-) TimerEvent: {}
+[111.750779] (-) TimerEvent: {}
+[111.851520] (-) TimerEvent: {}
+[111.952257] (-) TimerEvent: {}
+[112.053072] (-) TimerEvent: {}
+[112.154153] (-) TimerEvent: {}
+[112.254955] (-) TimerEvent: {}
+[112.356322] (-) TimerEvent: {}
+[112.457167] (-) TimerEvent: {}
+[112.557941] (-) TimerEvent: {}
+[112.658774] (-) TimerEvent: {}
+[112.759519] (-) TimerEvent: {}
+[112.860429] (-) TimerEvent: {}
+[112.961282] (-) TimerEvent: {}
+[113.062160] (-) TimerEvent: {}
+[113.163056] (-) TimerEvent: {}
+[113.264006] (-) TimerEvent: {}
+[113.365326] (-) TimerEvent: {}
+[113.466949] (-) TimerEvent: {}
+[113.567673] (-) TimerEvent: {}
+[113.668515] (-) TimerEvent: {}
+[113.769820] (-) TimerEvent: {}
+[113.870795] (-) TimerEvent: {}
+[113.971669] (-) TimerEvent: {}
+[114.072482] (-) TimerEvent: {}
+[114.173329] (-) TimerEvent: {}
+[114.274097] (-) TimerEvent: {}
+[114.374908] (-) TimerEvent: {}
+[114.475666] (-) TimerEvent: {}
+[114.576422] (-) TimerEvent: {}
+[114.677392] (-) TimerEvent: {}
+[114.778325] (-) TimerEvent: {}
+[114.879115] (-) TimerEvent: {}
+[114.980000] (-) TimerEvent: {}
+[115.080801] (-) TimerEvent: {}
+[115.181650] (-) TimerEvent: {}
+[115.282491] (-) TimerEvent: {}
+[115.383234] (-) TimerEvent: {}
+[115.483980] (-) TimerEvent: {}
+[115.585064] (-) TimerEvent: {}
+[115.685884] (-) TimerEvent: {}
+[115.786688] (-) TimerEvent: {}
+[115.887439] (-) TimerEvent: {}
+[115.990218] (-) TimerEvent: {}
+[116.090966] (-) TimerEvent: {}
+[116.191806] (-) TimerEvent: {}
+[116.292779] (-) TimerEvent: {}
+[116.393606] (-) TimerEvent: {}
+[116.494374] (-) TimerEvent: {}
+[116.595104] (-) TimerEvent: {}
+[116.695888] (-) TimerEvent: {}
+[116.796722] (-) TimerEvent: {}
+[116.897514] (-) TimerEvent: {}
+[116.998297] (-) TimerEvent: {}
+[117.099079] (-) TimerEvent: {}
+[117.199804] (-) TimerEvent: {}
+[117.300589] (-) TimerEvent: {}
+[117.401401] (-) TimerEvent: {}
+[117.502377] (-) TimerEvent: {}
+[117.603702] (-) TimerEvent: {}
+[117.704547] (-) TimerEvent: {}
+[117.805399] (-) TimerEvent: {}
+[117.906264] (-) TimerEvent: {}
+[118.006998] (-) TimerEvent: {}
+[118.107842] (-) TimerEvent: {}
+[118.208643] (-) TimerEvent: {}
+[118.309444] (-) TimerEvent: {}
+[118.410281] (-) TimerEvent: {}
+[118.511063] (-) TimerEvent: {}
+[118.611785] (-) TimerEvent: {}
+[118.712612] (-) TimerEvent: {}
+[118.813475] (-) TimerEvent: {}
+[118.914301] (-) TimerEvent: {}
+[119.015140] (-) TimerEvent: {}
+[119.115925] (-) TimerEvent: {}
+[119.216719] (-) TimerEvent: {}
+[119.317507] (-) TimerEvent: {}
+[119.418295] (-) TimerEvent: {}
+[119.519084] (-) TimerEvent: {}
+[119.619859] (-) TimerEvent: {}
+[119.720669] (-) TimerEvent: {}
+[119.821462] (-) TimerEvent: {}
+[119.922280] (-) TimerEvent: {}
+[120.023071] (-) TimerEvent: {}
+[120.123821] (-) TimerEvent: {}
+[120.224652] (-) TimerEvent: {}
+[120.325592] (-) TimerEvent: {}
+[120.426443] (-) TimerEvent: {}
+[120.527240] (-) TimerEvent: {}
+[120.628027] (-) TimerEvent: {}
+[120.728807] (-) TimerEvent: {}
+[120.829581] (-) TimerEvent: {}
+[120.930516] (-) TimerEvent: {}
+[121.031300] (-) TimerEvent: {}
+[121.132087] (-) TimerEvent: {}
+[121.232874] (-) TimerEvent: {}
+[121.333663] (-) TimerEvent: {}
+[121.435783] (-) TimerEvent: {}
+[121.536562] (-) TimerEvent: {}
+[121.637438] (-) TimerEvent: {}
+[121.738289] (-) TimerEvent: {}
+[121.839126] (-) TimerEvent: {}
+[121.939914] (-) TimerEvent: {}
+[122.040755] (-) TimerEvent: {}
+[122.141595] (-) TimerEvent: {}
+[122.242675] (-) TimerEvent: {}
+[122.343402] (-) TimerEvent: {}
+[122.444191] (-) TimerEvent: {}
+[122.545042] (-) TimerEvent: {}
+[122.645854] (-) TimerEvent: {}
+[122.746743] (-) TimerEvent: {}
+[122.847482] (-) TimerEvent: {}
+[122.948365] (-) TimerEvent: {}
+[123.049168] (-) TimerEvent: {}
+[123.150003] (-) TimerEvent: {}
+[123.250850] (-) TimerEvent: {}
+[123.351700] (-) TimerEvent: {}
+[123.452556] (-) TimerEvent: {}
+[123.553408] (-) TimerEvent: {}
+[123.654260] (-) TimerEvent: {}
+[123.755075] (-) TimerEvent: {}
+[123.856927] (-) TimerEvent: {}
+[123.957829] (-) TimerEvent: {}
+[124.058794] (-) TimerEvent: {}
+[124.159561] (-) TimerEvent: {}
+[124.260389] (-) TimerEvent: {}
+[124.361282] (-) TimerEvent: {}
+[124.462085] (-) TimerEvent: {}
+[124.562844] (-) TimerEvent: {}
+[124.663590] (-) TimerEvent: {}
+[124.764478] (-) TimerEvent: {}
+[124.865791] (-) TimerEvent: {}
+[124.966609] (-) TimerEvent: {}
+[125.067402] (-) TimerEvent: {}
+[125.168216] (-) TimerEvent: {}
+[125.269085] (-) TimerEvent: {}
+[125.369930] (-) TimerEvent: {}
+[125.470960] (-) TimerEvent: {}
+[125.473396] (aruco_opencv) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libaruco_opencv.so\x1b[0m\n'}
+[125.571245] (-) TimerEvent: {}
+[125.672624] (-) TimerEvent: {}
+[125.773693] (-) TimerEvent: {}
+[125.874614] (-) TimerEvent: {}
+[125.975471] (-) TimerEvent: {}
+[126.076337] (-) TimerEvent: {}
+[126.177210] (-) TimerEvent: {}
+[126.278087] (-) TimerEvent: {}
+[126.378943] (-) TimerEvent: {}
+[126.479863] (-) TimerEvent: {}
+[126.580744] (-) TimerEvent: {}
+[126.681714] (-) TimerEvent: {}
+[126.782674] (-) TimerEvent: {}
+[126.883481] (-) TimerEvent: {}
+[126.984367] (-) TimerEvent: {}
+[127.085350] (-) TimerEvent: {}
+[127.186311] (-) TimerEvent: {}
+[127.287074] (-) TimerEvent: {}
+[127.387944] (-) TimerEvent: {}
+[127.488804] (-) TimerEvent: {}
+[127.589668] (-) TimerEvent: {}
+[127.690540] (-) TimerEvent: {}
+[127.791553] (-) TimerEvent: {}
+[127.892764] (-) TimerEvent: {}
+[127.993840] (-) TimerEvent: {}
+[128.094778] (-) TimerEvent: {}
+[128.195572] (-) TimerEvent: {}
+[128.296436] (-) TimerEvent: {}
+[128.397453] (-) TimerEvent: {}
+[128.498239] (-) TimerEvent: {}
+[128.598983] (-) TimerEvent: {}
+[128.699769] (-) TimerEvent: {}
+[128.800594] (-) TimerEvent: {}
+[128.901581] (-) TimerEvent: {}
+[129.002546] (-) TimerEvent: {}
+[129.103388] (-) TimerEvent: {}
+[129.204252] (-) TimerEvent: {}
+[129.305150] (-) TimerEvent: {}
+[129.406066] (-) TimerEvent: {}
+[129.507084] (-) TimerEvent: {}
+[129.607814] (-) TimerEvent: {}
+[129.708654] (-) TimerEvent: {}
+[129.809442] (-) TimerEvent: {}
+[129.910281] (-) TimerEvent: {}
+[130.011107] (-) TimerEvent: {}
+[130.065192] (aruco_opencv) StdoutLine: {'line': b'[100%] Built target aruco_opencv\n'}
+[130.101585] (aruco_opencv) CommandEnded: {'returncode': 0}
+[130.111640] (-) TimerEvent: {}
+[130.212824] (-) TimerEvent: {}
+[130.313503] (-) TimerEvent: {}
+[130.390776] (aruco_opencv) JobProgress: {'identifier': 'aruco_opencv', 'progress': 'install'}
+[130.392352] (aruco_opencv) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/jetbot/ece417/ws/build/aruco_opencv'], 'cwd': '/home/jetbot/ece417/ws/build/aruco_opencv', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib:/home/jetbot/ece417/ws/install/gscam/lib:/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/home/jetbot/ece417/ws/install/gscam:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/aruco_opencv'), ('PYTHONPATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/py_pubsub:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/aruco_opencv_msgs:/home/jetbot/ece417/ws/install/gscam:/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[130.413799] (-) TimerEvent: {}
+[130.514672] (-) TimerEvent: {}
+[130.562466] (aruco_opencv) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[130.563971] (aruco_opencv) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[130.565214] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/lib/aruco_opencv/aruco_tracker\n'}
+[130.575173] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/lib/aruco_opencv/aruco_tracker_autostart\n'}
+[130.584198] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/lib/libaruco_opencv.so\n'}
+[130.593899] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/config/aruco_tracker.yaml\n'}
+[130.602195] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/config/board_descriptions.yaml\n'}
+[130.611253] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/launch/aruco_tracker.launch.xml\n'}
+[130.614877] (-) TimerEvent: {}
+[130.619951] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/lib/aruco_opencv/create_board\n'}
+[130.628413] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/lib/aruco_opencv/create_marker\n'}
+[130.637114] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/ament_index/resource_index/package_run_dependencies/aruco_opencv\n'}
+[130.645834] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/ament_index/resource_index/parent_prefix_path/aruco_opencv\n'}
+[130.655679] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/environment/ament_prefix_path.sh\n'}
+[130.664554] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/environment/ament_prefix_path.dsv\n'}
+[130.673529] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/environment/path.sh\n'}
+[130.683257] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/environment/path.dsv\n'}
+[130.692040] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/local_setup.bash\n'}
+[130.700554] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/local_setup.sh\n'}
+[130.709110] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/local_setup.zsh\n'}
+[130.715119] (-) TimerEvent: {}
+[130.717828] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/local_setup.dsv\n'}
+[130.726488] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.dsv\n'}
+[130.735089] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/ament_index/resource_index/packages/aruco_opencv\n'}
+[130.743844] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/ament_index/resource_index/rclcpp_components/aruco_opencv\n'}
+[130.752472] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/cmake/aruco_opencvConfig.cmake\n'}
+[130.761148] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/cmake/aruco_opencvConfig-version.cmake\n'}
+[130.769844] (aruco_opencv) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/aruco_opencv/share/aruco_opencv/package.xml\n'}
+[130.805445] (aruco_opencv) CommandEnded: {'returncode': 0}
+[130.817406] (-) TimerEvent: {}
+[130.928306] (-) TimerEvent: {}
+[131.039438] (-) TimerEvent: {}
+[131.140641] (-) TimerEvent: {}
+[131.241376] (-) TimerEvent: {}
+[131.347268] (-) TimerEvent: {}
+[131.453058] (-) TimerEvent: {}
+[131.538307] (aruco_opencv) JobEnded: {'identifier': 'aruco_opencv', 'rc': 0}
+[131.545727] (-) EventReactorShutdown: {}

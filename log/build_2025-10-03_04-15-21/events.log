@@ -1,0 +1,173 @@
+[0.000000] (-) TimerEvent: {}
+[0.000576] (jetbot_ros) JobQueued: {'identifier': 'jetbot_ros', 'dependencies': OrderedDict()}
+[0.000775] (jetbot_ros) JobStarted: {'identifier': 'jetbot_ros'}
+[0.096902] (-) TimerEvent: {}
+[0.202771] (-) TimerEvent: {}
+[0.303696] (-) TimerEvent: {}
+[0.404649] (-) TimerEvent: {}
+[0.505374] (-) TimerEvent: {}
+[0.606038] (-) TimerEvent: {}
+[0.706762] (-) TimerEvent: {}
+[0.811809] (-) TimerEvent: {}
+[0.912609] (-) TimerEvent: {}
+[1.013319] (-) TimerEvent: {}
+[1.114043] (-) TimerEvent: {}
+[1.214772] (-) TimerEvent: {}
+[1.315459] (-) TimerEvent: {}
+[1.416245] (-) TimerEvent: {}
+[1.516944] (-) TimerEvent: {}
+[1.617698] (-) TimerEvent: {}
+[1.718414] (-) TimerEvent: {}
+[1.819226] (-) TimerEvent: {}
+[1.923169] (-) TimerEvent: {}
+[2.024306] (-) TimerEvent: {}
+[2.125144] (-) TimerEvent: {}
+[2.225809] (-) TimerEvent: {}
+[2.326572] (-) TimerEvent: {}
+[2.427281] (-) TimerEvent: {}
+[2.527988] (-) TimerEvent: {}
+[2.628670] (-) TimerEvent: {}
+[2.729372] (-) TimerEvent: {}
+[2.830159] (-) TimerEvent: {}
+[2.931325] (-) TimerEvent: {}
+[3.032026] (-) TimerEvent: {}
+[3.132698] (-) TimerEvent: {}
+[3.233405] (-) TimerEvent: {}
+[3.334107] (-) TimerEvent: {}
+[3.434805] (-) TimerEvent: {}
+[3.535524] (-) TimerEvent: {}
+[3.636268] (-) TimerEvent: {}
+[3.736923] (-) TimerEvent: {}
+[3.837633] (-) TimerEvent: {}
+[3.938309] (-) TimerEvent: {}
+[4.039023] (-) TimerEvent: {}
+[4.139756] (-) TimerEvent: {}
+[4.240536] (-) TimerEvent: {}
+[4.341332] (-) TimerEvent: {}
+[4.442176] (-) TimerEvent: {}
+[4.466769] (jetbot_ros) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--editable', '--build-directory', '/home/jetbot/ece417/ws/build/jetbot_ros/build', '--no-deps', 'install_data'], 'cwd': '/home/jetbot/ece417/ws/build/jetbot_ros', 'env': {'PYTHONIOENCODING': 'utf-8', 'HOSTNAME': 'nano-4gb-jp45', 'ROS_PACKAGE_PATH': '/ros_deep_learning/install/ros_deep_learning/share', 'LD_LIBRARY_PATH': '/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:', 'SHLVL': '1', 'OLDPWD': '/home/jetbot/ece417', 'HOME': '/root', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/ros_deep_learning/install:/opt/ros/humble/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'PKG_CONFIG_PATH': '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'en_US.UTF-8', 'LD_PRELOAD': '/usr/lib/aarch64-linux-gnu/libgomp.so.1', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_ROOT': '/opt/ros/humble', 'AMENT_PREFIX_PATH': '/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'PWD': '/home/jetbot/ece417/ws/build/jetbot_ros', 'PYTHONPATH': '/home/jetbot/ece417/ws/build/jetbot_ros/prefix_override:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages', 'NVIDIA_VISIBLE_DEVICES': 'all', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'}, 'shell': False}
+[4.542477] (-) TimerEvent: {}
+[4.643377] (-) TimerEvent: {}
+[4.744102] (-) TimerEvent: {}
+[4.844873] (-) TimerEvent: {}
+[4.945634] (-) TimerEvent: {}
+[5.046411] (-) TimerEvent: {}
+[5.147113] (-) TimerEvent: {}
+[5.247856] (-) TimerEvent: {}
+[5.348643] (-) TimerEvent: {}
+[5.449389] (-) TimerEvent: {}
+[5.550092] (-) TimerEvent: {}
+[5.650858] (-) TimerEvent: {}
+[5.751620] (-) TimerEvent: {}
+[5.852399] (-) TimerEvent: {}
+[5.865847] (jetbot_ros) StderrLine: {'line': b"/usr/local/lib/python3.6/dist-packages/setuptools/dist.py:726: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[5.866735] (jetbot_ros) StderrLine: {'line': b'  % (opt, underscore_opt)\n'}
+[5.952556] (-) TimerEvent: {}
+[6.053332] (-) TimerEvent: {}
+[6.102226] (jetbot_ros) StdoutLine: {'line': b'running develop\n'}
+[6.105494] (jetbot_ros) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/easy_install.py:159: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[6.106172] (jetbot_ros) StderrLine: {'line': b'  EasyInstallDeprecationWarning,\n'}
+[6.112792] (jetbot_ros) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/install.py:37: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[6.113407] (jetbot_ros) StderrLine: {'line': b'  setuptools.SetuptoolsDeprecationWarning,\n'}
+[6.153538] (-) TimerEvent: {}
+[6.254269] (-) TimerEvent: {}
+[6.355009] (-) TimerEvent: {}
+[6.455755] (-) TimerEvent: {}
+[6.556554] (-) TimerEvent: {}
+[6.657297] (-) TimerEvent: {}
+[6.758095] (-) TimerEvent: {}
+[6.858835] (-) TimerEvent: {}
+[6.959588] (-) TimerEvent: {}
+[7.030015] (jetbot_ros) StdoutLine: {'line': b'running egg_info\n'}
+[7.030674] (jetbot_ros) StdoutLine: {'line': b'creating jetbot_ros.egg-info\n'}
+[7.031459] (jetbot_ros) StdoutLine: {'line': b'writing jetbot_ros.egg-info/PKG-INFO\n'}
+[7.032146] (jetbot_ros) StdoutLine: {'line': b'writing dependency_links to jetbot_ros.egg-info/dependency_links.txt\n'}
+[7.032855] (jetbot_ros) StdoutLine: {'line': b'writing entry points to jetbot_ros.egg-info/entry_points.txt\n'}
+[7.033580] (jetbot_ros) StdoutLine: {'line': b'writing requirements to jetbot_ros.egg-info/requires.txt\n'}
+[7.034042] (jetbot_ros) StdoutLine: {'line': b'writing top-level names to jetbot_ros.egg-info/top_level.txt\n'}
+[7.034571] (jetbot_ros) StdoutLine: {'line': b"writing manifest file 'jetbot_ros.egg-info/SOURCES.txt'\n"}
+[7.044450] (jetbot_ros) StdoutLine: {'line': b"reading manifest file 'jetbot_ros.egg-info/SOURCES.txt'\n"}
+[7.051073] (jetbot_ros) StdoutLine: {'line': b"writing manifest file 'jetbot_ros.egg-info/SOURCES.txt'\n"}
+[7.059795] (-) TimerEvent: {}
+[7.160916] (-) TimerEvent: {}
+[7.257622] (jetbot_ros) StdoutLine: {'line': b'running build_ext\n'}
+[7.258559] (jetbot_ros) StdoutLine: {'line': b'Creating /home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages/jetbot-ros.egg-link (link to .)\n'}
+[7.261020] (-) TimerEvent: {}
+[7.262767] (jetbot_ros) StdoutLine: {'line': b'Installing data_collection script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[7.263589] (jetbot_ros) StdoutLine: {'line': b'Installing gazebo_spawn script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[7.264455] (jetbot_ros) StdoutLine: {'line': b'Installing motors_nvidia script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[7.265063] (jetbot_ros) StdoutLine: {'line': b'Installing motors_sparkfun script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[7.265648] (jetbot_ros) StdoutLine: {'line': b'Installing motors_waveshare script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[7.266152] (jetbot_ros) StdoutLine: {'line': b'Installing nav_model script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[7.266602] (jetbot_ros) StdoutLine: {'line': b'Installing oled_ssd1306 script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[7.267216] (jetbot_ros) StdoutLine: {'line': b'Installing teleop_keyboard script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[7.267792] (jetbot_ros) StdoutLine: {'line': b'\n'}
+[7.268429] (jetbot_ros) StdoutLine: {'line': b'Installed /home/jetbot/ece417/ws/build/jetbot_ros\n'}
+[7.269050] (jetbot_ros) StdoutLine: {'line': b'running install_data\n'}
+[7.269678] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/ament_index\n'}
+[7.270224] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/ament_index/resource_index\n'}
+[7.270820] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/ament_index/resource_index/packages\n'}
+[7.271340] (jetbot_ros) StdoutLine: {'line': b'copying resource/jetbot_ros -> /home/jetbot/ece417/ws/install/jetbot_ros/share/ament_index/resource_index/packages\n'}
+[7.271868] (jetbot_ros) StdoutLine: {'line': b'copying package.xml -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros\n'}
+[7.272454] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/launch\n'}
+[7.273085] (jetbot_ros) StdoutLine: {'line': b'copying launch/teleop_keyboard.launch.py -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/launch\n'}
+[7.273615] (jetbot_ros) StdoutLine: {'line': b'copying launch/nav_model.launch.py -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/launch\n'}
+[7.274346] (jetbot_ros) StdoutLine: {'line': b'copying launch/gazebo_nav.launch.py -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/launch\n'}
+[7.274916] (jetbot_ros) StdoutLine: {'line': b'copying launch/gazebo_world.launch.py -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/launch\n'}
+[7.275468] (jetbot_ros) StdoutLine: {'line': b'copying launch/jetbot_nvidia.launch.py -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/launch\n'}
+[7.275997] (jetbot_ros) StdoutLine: {'line': b'copying launch/data_collection.launch.py -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/launch\n'}
+[7.276594] (jetbot_ros) StdoutLine: {'line': b'copying launch/jetbot_sparkfun.launch.py -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/launch\n'}
+[7.277205] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.277749] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/worlds/dirt_path_simple_diff.world -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.278225] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/worlds/dirt_path_curves.world -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.278705] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/worlds/dirt_path_curves_simple_diff.world -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.279190] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/worlds/maze_obstacles_simple_diff.world -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.279711] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/worlds/maze_simple_diff.world -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.280279] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/worlds/maze_obstacles.world -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.280821] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/worlds/maze.world -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.281303] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/worlds/dirt_path.world -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/worlds\n'}
+[7.281786] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models\n'}
+[7.282265] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path\n'}
+[7.282739] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path/grass_grass_0105_02_tiled_1024.jpg -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path\n'}
+[7.285082] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path/ground_stone_ground_0002_02_tiled_1024.jpg -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path\n'}
+[7.288992] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path/dirt_path.dae -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path\n'}
+[7.289634] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path/model.sdf -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path\n'}
+[7.290176] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path/model.config -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path\n'}
+[7.290769] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/simple_diff\n'}
+[7.291277] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/simple_diff/model.sdf -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/simple_diff\n'}
+[7.291782] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/simple_diff/model.config -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/simple_diff\n'}
+[7.292372] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/ground_plane_grass\n'}
+[7.292869] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/ground_plane_grass/grass_grass_0105_02_tiled_1024.jpg -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/ground_plane_grass\n'}
+[7.299376] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/ground_plane_grass/ground_plane_grass.blend -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/ground_plane_grass\n'}
+[7.303096] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/ground_plane_grass/model.sdf -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/ground_plane_grass\n'}
+[7.303730] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/ground_plane_grass/model.config -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/ground_plane_grass\n'}
+[7.304329] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/ground_plane_grass/ground_plane_grass.dae -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/ground_plane_grass\n'}
+[7.304994] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/simple_diff_ros\n'}
+[7.305516] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/simple_diff_ros/model.sdf -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/simple_diff_ros\n'}
+[7.306037] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/simple_diff_ros/model.config -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/simple_diff_ros\n'}
+[7.306548] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/maze\n'}
+[7.307056] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/maze/model.sdf -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/maze\n'}
+[7.307635] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/maze/model.config -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/maze\n'}
+[7.308110] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path_curves\n'}
+[7.308679] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path_curves/grass_grass_0105_02_tiled_1024.jpg -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path_curves\n'}
+[7.314902] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path_curves/ground_stone_ground_0002_02_tiled_1024.jpg -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path_curves\n'}
+[7.318806] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path_curves/model.sdf -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path_curves\n'}
+[7.319712] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path_curves/model.config -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path_curves\n'}
+[7.320259] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/dirt_path_curves/dirt_path_curves.dae -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/dirt_path_curves\n'}
+[7.320930] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot\n'}
+[7.321537] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/jetbot/model.original.sdf -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot\n'}
+[7.322047] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/jetbot/model.sdf -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot\n'}
+[7.322587] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/jetbot/model.config -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot\n'}
+[7.323069] (jetbot_ros) StdoutLine: {'line': b'creating /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot/meshes\n'}
+[7.323546] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/jetbot/meshes/JetBot-v3-Chassis.stl -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot/meshes\n'}
+[7.361206] (-) TimerEvent: {}
+[7.364843] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/jetbot/meshes/JetBot-v3-Chassis.dae -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot/meshes\n'}
+[7.420760] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/jetbot/meshes/JetBot-v3-Wheel.stl -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot/meshes\n'}
+[7.422129] (jetbot_ros) StdoutLine: {'line': b'copying gazebo/models/jetbot/meshes/JetBot-v3-Chassis_simplified.stl -> /home/jetbot/ece417/ws/install/jetbot_ros/share/jetbot_ros/models/jetbot/meshes\n'}
+[7.461467] (-) TimerEvent: {}
+[7.562466] (jetbot_ros) CommandEnded: {'returncode': 0}
+[7.574227] (-) TimerEvent: {}
+[7.677899] (-) TimerEvent: {}
+[7.781133] (-) TimerEvent: {}
+[7.803665] (jetbot_ros) JobEnded: {'identifier': 'jetbot_ros', 'rc': 0}
+[7.807214] (-) EventReactorShutdown: {}

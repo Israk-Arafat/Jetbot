@@ -1,0 +1,1006 @@
+[0.000000] (-) TimerEvent: {}
+[0.000499] (gscam) JobQueued: {'identifier': 'gscam', 'dependencies': OrderedDict()}
+[0.000703] (jetbot_ros) JobQueued: {'identifier': 'jetbot_ros', 'dependencies': OrderedDict()}
+[0.001728] (py_pubsub) JobQueued: {'identifier': 'py_pubsub', 'dependencies': OrderedDict()}
+[0.003218] (gscam) JobStarted: {'identifier': 'gscam'}
+[0.099635] (-) TimerEvent: {}
+[0.201055] (-) TimerEvent: {}
+[0.207764] (jetbot_ros) JobStarted: {'identifier': 'jetbot_ros'}
+[0.303016] (-) TimerEvent: {}
+[0.396481] (py_pubsub) JobStarted: {'identifier': 'py_pubsub'}
+[0.412413] (-) TimerEvent: {}
+[0.528539] (-) TimerEvent: {}
+[0.576569] (gscam) JobProgress: {'identifier': 'gscam', 'progress': 'cmake'}
+[0.577385] (gscam) Command: {'cmd': ['/usr/local/bin/cmake', '/home/jetbot/ece417/ws/src/gscam', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/jetbot/ece417/ws/install/gscam'], 'cwd': '/home/jetbot/ece417/ws/build/gscam', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/gscam'), ('PYTHONPATH', '/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[0.628852] (-) TimerEvent: {}
+[0.729874] (-) TimerEvent: {}
+[0.830670] (-) TimerEvent: {}
+[0.931526] (-) TimerEvent: {}
+[1.032268] (-) TimerEvent: {}
+[1.133116] (-) TimerEvent: {}
+[1.233903] (-) TimerEvent: {}
+[1.334635] (-) TimerEvent: {}
+[1.435505] (-) TimerEvent: {}
+[1.536379] (-) TimerEvent: {}
+[1.637155] (-) TimerEvent: {}
+[1.737936] (-) TimerEvent: {}
+[1.838722] (-) TimerEvent: {}
+[1.939569] (-) TimerEvent: {}
+[2.040308] (-) TimerEvent: {}
+[2.141087] (-) TimerEvent: {}
+[2.242034] (-) TimerEvent: {}
+[2.342885] (-) TimerEvent: {}
+[2.445755] (-) TimerEvent: {}
+[2.547678] (-) TimerEvent: {}
+[2.552565] (gscam) StdoutLine: {'line': b'-- The C compiler identification is GNU 7.5.0\n'}
+[2.559140] (gscam) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 7.5.0\n'}
+[2.560081] (gscam) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.560710] (gscam) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.561342] (gscam) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.561977] (gscam) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.562913] (gscam) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.563631] (gscam) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.564245] (gscam) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.568264] (gscam) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.568893] (gscam) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.569419] (gscam) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.569925] (gscam) StdoutLine: {'line': b'-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.1") \n'}
+[2.570424] (gscam) StdoutLine: {'line': b"-- Checking for module 'gstreamer-1.0'\n"}
+[2.614988] (gscam) StdoutLine: {'line': b'--   Found gstreamer-1.0, version 1.14.5\n'}
+[2.647826] (-) TimerEvent: {}
+[2.748787] (-) TimerEvent: {}
+[2.758814] (gscam) StdoutLine: {'line': b"-- Checking for module 'gstreamer-app-1.0'\n"}
+[2.813990] (gscam) StdoutLine: {'line': b'--   Found gstreamer-app-1.0, version 1.14.5\n'}
+[2.849018] (-) TimerEvent: {}
+[2.949862] (-) TimerEvent: {}
+[2.982051] (gscam) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.4 (/opt/ros/humble/install/share/ament_cmake/cmake)\n'}
+[3.050092] (-) TimerEvent: {}
+[3.150906] (-) TimerEvent: {}
+[3.251736] (-) TimerEvent: {}
+[3.352464] (-) TimerEvent: {}
+[3.453258] (-) TimerEvent: {}
+[3.554066] (-) TimerEvent: {}
+[3.654858] (-) TimerEvent: {}
+[3.756386] (-) TimerEvent: {}
+[3.857183] (-) TimerEvent: {}
+[3.958066] (-) TimerEvent: {}
+[4.059023] (-) TimerEvent: {}
+[4.159913] (-) TimerEvent: {}
+[4.260769] (-) TimerEvent: {}
+[4.362352] (-) TimerEvent: {}
+[4.468333] (-) TimerEvent: {}
+[4.574541] (-) TimerEvent: {}
+[4.677456] (-) TimerEvent: {}
+[4.779964] (-) TimerEvent: {}
+[4.882409] (-) TimerEvent: {}
+[4.984924] (-) TimerEvent: {}
+[5.087561] (-) TimerEvent: {}
+[5.188390] (-) TimerEvent: {}
+[5.290814] (-) TimerEvent: {}
+[5.399913] (-) TimerEvent: {}
+[5.502342] (-) TimerEvent: {}
+[5.603145] (-) TimerEvent: {}
+[5.705565] (-) TimerEvent: {}
+[5.808042] (-) TimerEvent: {}
+[5.910456] (-) TimerEvent: {}
+[6.012718] (-) TimerEvent: {}
+[6.115091] (-) TimerEvent: {}
+[6.217535] (-) TimerEvent: {}
+[6.319853] (-) TimerEvent: {}
+[6.422369] (-) TimerEvent: {}
+[6.524846] (-) TimerEvent: {}
+[6.625684] (-) TimerEvent: {}
+[6.726516] (-) TimerEvent: {}
+[6.827389] (-) TimerEvent: {}
+[6.933295] (-) TimerEvent: {}
+[7.035115] (-) TimerEvent: {}
+[7.136097] (-) TimerEvent: {}
+[7.237042] (-) TimerEvent: {}
+[7.338008] (-) TimerEvent: {}
+[7.418789] (py_pubsub) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--editable', '--build-directory', '/home/jetbot/ece417/ws/build/py_pubsub/build', '--no-deps', 'install_data'], 'cwd': '/home/jetbot/ece417/ws/build/py_pubsub', 'env': {'PYTHONIOENCODING': 'utf-8', 'HOSTNAME': 'nano-4gb-jp45', 'ROS_PACKAGE_PATH': '/ros_deep_learning/install/ros_deep_learning/share', 'LD_LIBRARY_PATH': '/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:', 'SHLVL': '1', 'OLDPWD': '/home/jetbot/ece417', 'CYCLONEDDS_URI': 'file:///home/jetbot/ece417/cyclonedds.xml', 'HOME': '/root', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'PKG_CONFIG_PATH': '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'en_US.UTF-8', 'LD_PRELOAD': '/usr/lib/aarch64-linux-gnu/libgomp.so.1', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_ROOT': '/opt/ros/humble', 'AMENT_PREFIX_PATH': '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'PWD': '/home/jetbot/ece417/ws/build/py_pubsub', 'PYTHONPATH': '/home/jetbot/ece417/ws/build/py_pubsub/prefix_override:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages', 'NVIDIA_VISIBLE_DEVICES': 'all', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'}, 'shell': False}
+[7.438229] (-) TimerEvent: {}
+[7.464612] (jetbot_ros) Command: {'cmd': ['/usr/bin/python3', 'setup.py', 'develop', '--editable', '--build-directory', '/home/jetbot/ece417/ws/build/jetbot_ros/build', '--no-deps', 'install_data'], 'cwd': '/home/jetbot/ece417/ws/build/jetbot_ros', 'env': {'PYTHONIOENCODING': 'utf-8', 'HOSTNAME': 'nano-4gb-jp45', 'ROS_PACKAGE_PATH': '/ros_deep_learning/install/ros_deep_learning/share', 'LD_LIBRARY_PATH': '/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:', 'SHLVL': '1', 'OLDPWD': '/home/jetbot/ece417', 'CYCLONEDDS_URI': 'file:///home/jetbot/ece417/cyclonedds.xml', 'HOME': '/root', 'ROS_PYTHON_VERSION': '3', 'COLCON_PREFIX_PATH': '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install', 'ROS_DISTRO': 'humble', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'PKG_CONFIG_PATH': '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig', 'TERM': 'xterm', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'en_US.UTF-8', 'LD_PRELOAD': '/usr/lib/aarch64-linux-gnu/libgomp.so.1', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_ROOT': '/opt/ros/humble', 'AMENT_PREFIX_PATH': '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install', 'DEBIAN_FRONTEND': 'noninteractive', 'SHELL': '/bin/bash', 'PWD': '/home/jetbot/ece417/ws/build/jetbot_ros', 'PYTHONPATH': '/home/jetbot/ece417/ws/build/jetbot_ros/prefix_override:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages', 'NVIDIA_VISIBLE_DEVICES': 'all', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'}, 'shell': False}
+[7.538574] (-) TimerEvent: {}
+[7.641002] (-) TimerEvent: {}
+[7.743536] (-) TimerEvent: {}
+[7.844330] (-) TimerEvent: {}
+[7.946619] (-) TimerEvent: {}
+[8.049216] (-) TimerEvent: {}
+[8.151462] (-) TimerEvent: {}
+[8.253768] (-) TimerEvent: {}
+[8.356042] (-) TimerEvent: {}
+[8.390676] (gscam) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3.6 (found version "3.6.9") found components: Interpreter \n'}
+[8.456220] (-) TimerEvent: {}
+[8.558269] (-) TimerEvent: {}
+[8.660395] (-) TimerEvent: {}
+[8.762737] (-) TimerEvent: {}
+[8.865230] (-) TimerEvent: {}
+[8.901676] (gscam) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[8.965391] (-) TimerEvent: {}
+[9.043596] (jetbot_ros) StderrLine: {'line': b"/usr/local/lib/python3.6/dist-packages/setuptools/dist.py:726: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[9.044378] (jetbot_ros) StderrLine: {'line': b'  % (opt, underscore_opt)\n'}
+[9.065616] (-) TimerEvent: {}
+[9.118124] (gscam) StdoutLine: {'line': b'-- Found class_loader: 2.2.0 (/opt/ros/humble/install/share/class_loader/cmake)\n'}
+[9.165861] (-) TimerEvent: {}
+[9.238946] (gscam) StdoutLine: {'line': b'-- Found image_transport: 3.1.5 (/opt/ros/humble/install/share/image_transport/cmake)\n'}
+[9.266088] (-) TimerEvent: {}
+[9.274008] (py_pubsub) StdoutLine: {'line': b'running develop\n'}
+[9.277273] (py_pubsub) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/easy_install.py:159: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[9.278216] (py_pubsub) StderrLine: {'line': b'  EasyInstallDeprecationWarning,\n'}
+[9.283997] (py_pubsub) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/install.py:37: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[9.284732] (py_pubsub) StderrLine: {'line': b'  setuptools.SetuptoolsDeprecationWarning,\n'}
+[9.313974] (jetbot_ros) StdoutLine: {'line': b'running develop\n'}
+[9.315533] (jetbot_ros) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/easy_install.py:159: EasyInstallDeprecationWarning: easy_install command is deprecated. Use build and pip and other standards-based tools.\n'}
+[9.316140] (jetbot_ros) StderrLine: {'line': b'  EasyInstallDeprecationWarning,\n'}
+[9.322145] (jetbot_ros) StderrLine: {'line': b'/usr/local/lib/python3.6/dist-packages/setuptools/command/install.py:37: SetuptoolsDeprecationWarning: setup.py install is deprecated. Use build and pip and other standards-based tools.\n'}
+[9.322799] (jetbot_ros) StderrLine: {'line': b'  setuptools.SetuptoolsDeprecationWarning,\n'}
+[9.366248] (-) TimerEvent: {}
+[9.467361] (-) TimerEvent: {}
+[9.569819] (-) TimerEvent: {}
+[9.601527] (gscam) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.4 (/opt/ros/humble/install/share/rosidl_generator_c/cmake)\n'}
+[9.648838] (gscam) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.4 (/opt/ros/humble/install/share/rosidl_adapter/cmake)\n'}
+[9.671554] (-) TimerEvent: {}
+[9.724336] (gscam) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.4 (/opt/ros/humble/install/share/rosidl_generator_cpp/cmake)\n'}
+[9.771708] (-) TimerEvent: {}
+[9.844789] (gscam) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.871862] (-) TimerEvent: {}
+[9.974074] (-) TimerEvent: {}
+[9.977037] (gscam) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[10.074245] (-) TimerEvent: {}
+[10.177051] (-) TimerEvent: {}
+[10.279222] (-) TimerEvent: {}
+[10.287193] (py_pubsub) StdoutLine: {'line': b'running egg_info\n'}
+[10.293985] (py_pubsub) StdoutLine: {'line': b'writing py_pubsub.egg-info/PKG-INFO\n'}
+[10.294744] (py_pubsub) StdoutLine: {'line': b'writing dependency_links to py_pubsub.egg-info/dependency_links.txt\n'}
+[10.295779] (py_pubsub) StdoutLine: {'line': b'writing entry points to py_pubsub.egg-info/entry_points.txt\n'}
+[10.296878] (py_pubsub) StdoutLine: {'line': b'writing requirements to py_pubsub.egg-info/requires.txt\n'}
+[10.297578] (py_pubsub) StdoutLine: {'line': b'writing top-level names to py_pubsub.egg-info/top_level.txt\n'}
+[10.305130] (py_pubsub) StdoutLine: {'line': b"reading manifest file 'py_pubsub.egg-info/SOURCES.txt'\n"}
+[10.311483] (py_pubsub) StdoutLine: {'line': b"writing manifest file 'py_pubsub.egg-info/SOURCES.txt'\n"}
+[10.348202] (jetbot_ros) StdoutLine: {'line': b'running egg_info\n'}
+[10.349031] (jetbot_ros) StdoutLine: {'line': b'writing jetbot_ros.egg-info/PKG-INFO\n'}
+[10.349786] (jetbot_ros) StdoutLine: {'line': b'writing dependency_links to jetbot_ros.egg-info/dependency_links.txt\n'}
+[10.350930] (jetbot_ros) StdoutLine: {'line': b'writing entry points to jetbot_ros.egg-info/entry_points.txt\n'}
+[10.351709] (jetbot_ros) StdoutLine: {'line': b'writing requirements to jetbot_ros.egg-info/requires.txt\n'}
+[10.352368] (jetbot_ros) StdoutLine: {'line': b'writing top-level names to jetbot_ros.egg-info/top_level.txt\n'}
+[10.363629] (jetbot_ros) StdoutLine: {'line': b"reading manifest file 'jetbot_ros.egg-info/SOURCES.txt'\n"}
+[10.374907] (jetbot_ros) StdoutLine: {'line': b"writing manifest file 'jetbot_ros.egg-info/SOURCES.txt'\n"}
+[10.379483] (-) TimerEvent: {}
+[10.481916] (-) TimerEvent: {}
+[10.497488] (gscam) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.1 (/opt/ros/humble/install/share/rmw_implementation_cmake/cmake)\n'}
+[10.519135] (gscam) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/install/share/rmw_cyclonedds_cpp/cmake)\n'}
+[10.560107] (py_pubsub) StdoutLine: {'line': b'running build_ext\n'}
+[10.561086] (py_pubsub) StdoutLine: {'line': b'Creating /home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages/py-pubsub.egg-link (link to .)\n'}
+[10.565790] (py_pubsub) StdoutLine: {'line': b'Installing listener script to /home/jetbot/ece417/ws/install/py_pubsub/lib/py_pubsub\n'}
+[10.566691] (py_pubsub) StdoutLine: {'line': b'Installing talker script to /home/jetbot/ece417/ws/install/py_pubsub/lib/py_pubsub\n'}
+[10.567549] (py_pubsub) StdoutLine: {'line': b'\n'}
+[10.568283] (py_pubsub) StdoutLine: {'line': b'Installed /home/jetbot/ece417/ws/build/py_pubsub\n'}
+[10.568814] (py_pubsub) StdoutLine: {'line': b'running install_data\n'}
+[10.582120] (-) TimerEvent: {}
+[10.609560] (jetbot_ros) StdoutLine: {'line': b'running build_ext\n'}
+[10.610546] (jetbot_ros) StdoutLine: {'line': b'Creating /home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages/jetbot-ros.egg-link (link to .)\n'}
+[10.616412] (jetbot_ros) StdoutLine: {'line': b'Installing data_collection script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[10.617452] (jetbot_ros) StdoutLine: {'line': b'Installing gazebo_spawn script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[10.618437] (jetbot_ros) StdoutLine: {'line': b'Installing motors_nvidia script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[10.619457] (jetbot_ros) StdoutLine: {'line': b'Installing motors_sparkfun script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[10.620379] (jetbot_ros) StdoutLine: {'line': b'Installing motors_waveshare script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[10.621320] (jetbot_ros) StdoutLine: {'line': b'Installing nav_model script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[10.622156] (jetbot_ros) StdoutLine: {'line': b'Installing oled_ssd1306 script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[10.623063] (jetbot_ros) StdoutLine: {'line': b'Installing teleop_keyboard script to /home/jetbot/ece417/ws/install/jetbot_ros/lib/jetbot_ros\n'}
+[10.623952] (jetbot_ros) StdoutLine: {'line': b'\n'}
+[10.624577] (jetbot_ros) StdoutLine: {'line': b'Installed /home/jetbot/ece417/ws/build/jetbot_ros\n'}
+[10.625187] (jetbot_ros) StdoutLine: {'line': b'running install_data\n'}
+[10.682322] (-) TimerEvent: {}
+[10.725222] (py_pubsub) CommandEnded: {'returncode': 0}
+[10.787576] (-) TimerEvent: {}
+[10.814482] (gscam) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[10.864809] (gscam) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[10.892822] (-) TimerEvent: {}
+[11.004778] (py_pubsub) JobEnded: {'identifier': 'py_pubsub', 'rc': 0}
+[11.043065] (-) TimerEvent: {}
+[11.054000] (jetbot_ros) CommandEnded: {'returncode': 0}
+[11.111726] (gscam) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed\n'}
+[11.112396] (gscam) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads\n'}
+[11.148975] (-) TimerEvent: {}
+[11.247873] (jetbot_ros) JobEnded: {'identifier': 'jetbot_ros', 'rc': 0}
+[11.249715] (-) TimerEvent: {}
+[11.280832] (gscam) StdoutLine: {'line': b'-- Looking for pthread_create in pthreads - not found\n'}
+[11.281710] (gscam) StdoutLine: {'line': b'-- Looking for pthread_create in pthread\n'}
+[11.349967] (-) TimerEvent: {}
+[11.450769] (-) TimerEvent: {}
+[11.472179] (gscam) StdoutLine: {'line': b'-- Looking for pthread_create in pthread - found\n'}
+[11.476198] (gscam) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[11.550999] (-) TimerEvent: {}
+[11.651785] (-) TimerEvent: {}
+[11.752520] (-) TimerEvent: {}
+[11.853257] (-) TimerEvent: {}
+[11.953992] (-) TimerEvent: {}
+[12.054724] (-) TimerEvent: {}
+[12.155470] (-) TimerEvent: {}
+[12.256157] (-) TimerEvent: {}
+[12.356911] (-) TimerEvent: {}
+[12.457973] (-) TimerEvent: {}
+[12.558725] (-) TimerEvent: {}
+[12.659456] (-) TimerEvent: {}
+[12.760187] (-) TimerEvent: {}
+[12.860902] (-) TimerEvent: {}
+[12.961661] (-) TimerEvent: {}
+[13.062381] (-) TimerEvent: {}
+[13.163081] (-) TimerEvent: {}
+[13.263836] (-) TimerEvent: {}
+[13.364550] (-) TimerEvent: {}
+[13.465387] (-) TimerEvent: {}
+[13.527185] (gscam) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.4 (/opt/ros/humble/install/share/rclcpp_components/cmake)\n'}
+[13.565607] (-) TimerEvent: {}
+[13.666412] (-) TimerEvent: {}
+[13.767188] (-) TimerEvent: {}
+[13.867981] (-) TimerEvent: {}
+[13.903352] (gscam) StdoutLine: {'line': b'-- Found camera_calibration_parsers: 3.1.5 (/opt/ros/humble/install/share/camera_calibration_parsers/cmake)\n'}
+[13.968154] (-) TimerEvent: {}
+[14.020759] (gscam) StdoutLine: {'line': b'-- Found camera_info_manager: 3.1.5 (/opt/ros/humble/install/share/camera_info_manager/cmake)\n'}
+[14.068357] (-) TimerEvent: {}
+[14.123399] (gscam) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.6 (/opt/ros/humble/install/share/ament_lint_auto/cmake)\n'}
+[14.168585] (-) TimerEvent: {}
+[14.269305] (-) TimerEvent: {}
+[14.370074] (-) TimerEvent: {}
+[14.470851] (-) TimerEvent: {}
+[14.571712] (-) TimerEvent: {}
+[14.672566] (-) TimerEvent: {}
+[14.741957] (gscam) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/install/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[14.755888] (gscam) StdoutLine: {'line': b'-- Check if compiler accepts -pthread\n'}
+[14.772744] (-) TimerEvent: {}
+[14.873624] (-) TimerEvent: {}
+[14.958466] (gscam) StdoutLine: {'line': b'-- Check if compiler accepts -pthread - yes\n'}
+[14.973876] (-) TimerEvent: {}
+[15.006173] (gscam) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[15.029058] (gscam) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[15.031603] (gscam) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/jetbot/ece417/ws/src/gscam/include\n'}
+[15.032256] (gscam) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[15.053594] (gscam) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[15.054352] (gscam) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[15.060004] (gscam) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[15.068073] (gscam) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[15.073670] (gscam) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[15.074343] (-) TimerEvent: {}
+[15.093874] (gscam) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[15.094540] (gscam) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[15.100286] (gscam) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[15.125481] (gscam) StdoutLine: {'line': b'-- Configuring done (14.2s)\n'}
+[15.174600] (-) TimerEvent: {}
+[15.246182] (gscam) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[15.256355] (gscam) StdoutLine: {'line': b'-- Build files have been written to: /home/jetbot/ece417/ws/build/gscam\n'}
+[15.274878] (-) TimerEvent: {}
+[15.314502] (gscam) CommandEnded: {'returncode': 0}
+[15.330552] (gscam) JobProgress: {'identifier': 'gscam', 'progress': 'build'}
+[15.330890] (gscam) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/jetbot/ece417/ws/build/gscam', '--', '-j4', '-l4'], 'cwd': '/home/jetbot/ece417/ws/build/gscam', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/gscam'), ('PYTHONPATH', '/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[15.375107] (-) TimerEvent: {}
+[15.475977] (-) TimerEvent: {}
+[15.553263] (gscam) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[15.554766] (gscam) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/gscam_node.dir/rclcpp_components/node_main_gscam_node.cpp.o\x1b[0m\n'}
+[15.555997] (gscam) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[15.560525] (gscam) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/gscam.dir/src/gscam.cpp.o\x1b[0m\n'}
+[15.576190] (-) TimerEvent: {}
+[15.677385] (-) TimerEvent: {}
+[15.778152] (-) TimerEvent: {}
+[15.879917] (-) TimerEvent: {}
+[15.981191] (-) TimerEvent: {}
+[16.082544] (-) TimerEvent: {}
+[16.183410] (-) TimerEvent: {}
+[16.285654] (-) TimerEvent: {}
+[16.386484] (-) TimerEvent: {}
+[16.487531] (-) TimerEvent: {}
+[16.589492] (-) TimerEvent: {}
+[16.691719] (-) TimerEvent: {}
+[16.793923] (-) TimerEvent: {}
+[16.896034] (-) TimerEvent: {}
+[16.997863] (-) TimerEvent: {}
+[17.100276] (-) TimerEvent: {}
+[17.202687] (-) TimerEvent: {}
+[17.304715] (-) TimerEvent: {}
+[17.406343] (-) TimerEvent: {}
+[17.508813] (-) TimerEvent: {}
+[17.611434] (-) TimerEvent: {}
+[17.713887] (-) TimerEvent: {}
+[17.815985] (-) TimerEvent: {}
+[17.917040] (-) TimerEvent: {}
+[18.019966] (-) TimerEvent: {}
+[18.120905] (-) TimerEvent: {}
+[18.223644] (-) TimerEvent: {}
+[18.308112] (gscam) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[18.323843] (-) TimerEvent: {}
+[18.367912] (gscam) StdoutLine: {'line': b'[ 50%] Built target gtest_main\n'}
+[18.424665] (-) TimerEvent: {}
+[18.530878] (-) TimerEvent: {}
+[18.633484] (-) TimerEvent: {}
+[18.736164] (-) TimerEvent: {}
+[18.838843] (-) TimerEvent: {}
+[18.941704] (-) TimerEvent: {}
+[19.044030] (-) TimerEvent: {}
+[19.146619] (-) TimerEvent: {}
+[19.248854] (-) TimerEvent: {}
+[19.351320] (-) TimerEvent: {}
+[19.453984] (-) TimerEvent: {}
+[19.556781] (-) TimerEvent: {}
+[19.659484] (-) TimerEvent: {}
+[19.762309] (-) TimerEvent: {}
+[19.865023] (-) TimerEvent: {}
+[19.967782] (-) TimerEvent: {}
+[20.070632] (-) TimerEvent: {}
+[20.173203] (-) TimerEvent: {}
+[20.275964] (-) TimerEvent: {}
+[20.378529] (-) TimerEvent: {}
+[20.491625] (-) TimerEvent: {}
+[20.594277] (-) TimerEvent: {}
+[20.695188] (-) TimerEvent: {}
+[20.797633] (-) TimerEvent: {}
+[20.900339] (-) TimerEvent: {}
+[21.003053] (-) TimerEvent: {}
+[21.106047] (-) TimerEvent: {}
+[21.208966] (-) TimerEvent: {}
+[21.311659] (-) TimerEvent: {}
+[21.414354] (-) TimerEvent: {}
+[21.515225] (-) TimerEvent: {}
+[21.618065] (-) TimerEvent: {}
+[21.720867] (-) TimerEvent: {}
+[21.823267] (-) TimerEvent: {}
+[21.927476] (-) TimerEvent: {}
+[22.029610] (-) TimerEvent: {}
+[22.131981] (-) TimerEvent: {}
+[22.234547] (-) TimerEvent: {}
+[22.337173] (-) TimerEvent: {}
+[22.439725] (-) TimerEvent: {}
+[22.542275] (-) TimerEvent: {}
+[22.644800] (-) TimerEvent: {}
+[22.747511] (-) TimerEvent: {}
+[22.850026] (-) TimerEvent: {}
+[22.952699] (-) TimerEvent: {}
+[23.059686] (-) TimerEvent: {}
+[23.162199] (-) TimerEvent: {}
+[23.264783] (-) TimerEvent: {}
+[23.365690] (-) TimerEvent: {}
+[23.468292] (-) TimerEvent: {}
+[23.570998] (-) TimerEvent: {}
+[23.673947] (-) TimerEvent: {}
+[23.776771] (-) TimerEvent: {}
+[23.879481] (-) TimerEvent: {}
+[23.982271] (-) TimerEvent: {}
+[24.085179] (-) TimerEvent: {}
+[24.186059] (-) TimerEvent: {}
+[24.286996] (-) TimerEvent: {}
+[24.388146] (-) TimerEvent: {}
+[24.490876] (-) TimerEvent: {}
+[24.593392] (-) TimerEvent: {}
+[24.699485] (-) TimerEvent: {}
+[24.801973] (-) TimerEvent: {}
+[24.904596] (-) TimerEvent: {}
+[25.007218] (-) TimerEvent: {}
+[25.109853] (-) TimerEvent: {}
+[25.212477] (-) TimerEvent: {}
+[25.315075] (-) TimerEvent: {}
+[25.418068] (-) TimerEvent: {}
+[25.520683] (-) TimerEvent: {}
+[25.623381] (-) TimerEvent: {}
+[25.727795] (-) TimerEvent: {}
+[25.830600] (-) TimerEvent: {}
+[25.932713] (-) TimerEvent: {}
+[26.035452] (-) TimerEvent: {}
+[26.138349] (-) TimerEvent: {}
+[26.239228] (-) TimerEvent: {}
+[26.340401] (-) TimerEvent: {}
+[26.443146] (-) TimerEvent: {}
+[26.546027] (-) TimerEvent: {}
+[26.648801] (-) TimerEvent: {}
+[26.751442] (-) TimerEvent: {}
+[26.853920] (-) TimerEvent: {}
+[26.956332] (-) TimerEvent: {}
+[27.058850] (-) TimerEvent: {}
+[27.161238] (-) TimerEvent: {}
+[27.263641] (-) TimerEvent: {}
+[27.374490] (-) TimerEvent: {}
+[27.476409] (-) TimerEvent: {}
+[27.577304] (-) TimerEvent: {}
+[27.679551] (-) TimerEvent: {}
+[27.782007] (-) TimerEvent: {}
+[27.884389] (-) TimerEvent: {}
+[27.987008] (-) TimerEvent: {}
+[28.089552] (-) TimerEvent: {}
+[28.173285] (gscam) StdoutLine: {'line': b'[ 60%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[28.189738] (-) TimerEvent: {}
+[28.290660] (-) TimerEvent: {}
+[28.310830] (gscam) StdoutLine: {'line': b'[ 60%] Built target gtest\n'}
+[28.390937] (-) TimerEvent: {}
+[28.491867] (-) TimerEvent: {}
+[28.592781] (-) TimerEvent: {}
+[28.693659] (-) TimerEvent: {}
+[28.794662] (-) TimerEvent: {}
+[28.895513] (-) TimerEvent: {}
+[28.997550] (-) TimerEvent: {}
+[29.098475] (-) TimerEvent: {}
+[29.199443] (-) TimerEvent: {}
+[29.300271] (-) TimerEvent: {}
+[29.401192] (-) TimerEvent: {}
+[29.502055] (-) TimerEvent: {}
+[29.602966] (-) TimerEvent: {}
+[29.703991] (-) TimerEvent: {}
+[29.804830] (-) TimerEvent: {}
+[29.905666] (-) TimerEvent: {}
+[30.006571] (-) TimerEvent: {}
+[30.107449] (-) TimerEvent: {}
+[30.208337] (-) TimerEvent: {}
+[30.311127] (-) TimerEvent: {}
+[30.412044] (-) TimerEvent: {}
+[30.514895] (-) TimerEvent: {}
+[30.616185] (-) TimerEvent: {}
+[30.717014] (-) TimerEvent: {}
+[30.817933] (-) TimerEvent: {}
+[30.918774] (-) TimerEvent: {}
+[31.019681] (-) TimerEvent: {}
+[31.120560] (-) TimerEvent: {}
+[31.221326] (-) TimerEvent: {}
+[31.322174] (-) TimerEvent: {}
+[31.423117] (-) TimerEvent: {}
+[31.524025] (-) TimerEvent: {}
+[31.624853] (-) TimerEvent: {}
+[31.725732] (-) TimerEvent: {}
+[31.826581] (-) TimerEvent: {}
+[31.927382] (-) TimerEvent: {}
+[32.028206] (-) TimerEvent: {}
+[32.128979] (-) TimerEvent: {}
+[32.229819] (-) TimerEvent: {}
+[32.330609] (-) TimerEvent: {}
+[32.431424] (-) TimerEvent: {}
+[32.532180] (-) TimerEvent: {}
+[32.633017] (-) TimerEvent: {}
+[32.733786] (-) TimerEvent: {}
+[32.835673] (-) TimerEvent: {}
+[32.936422] (-) TimerEvent: {}
+[33.037963] (-) TimerEvent: {}
+[33.090516] (gscam) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX executable gscam_node\x1b[0m\n'}
+[33.138148] (-) TimerEvent: {}
+[33.238927] (-) TimerEvent: {}
+[33.339863] (-) TimerEvent: {}
+[33.440683] (-) TimerEvent: {}
+[33.541519] (-) TimerEvent: {}
+[33.642348] (-) TimerEvent: {}
+[33.743174] (-) TimerEvent: {}
+[33.808547] (gscam) StdoutLine: {'line': b'[ 70%] Built target gscam_node\n'}
+[33.843479] (-) TimerEvent: {}
+[33.944276] (-) TimerEvent: {}
+[34.045073] (-) TimerEvent: {}
+[34.145929] (-) TimerEvent: {}
+[34.246759] (-) TimerEvent: {}
+[34.347567] (-) TimerEvent: {}
+[34.448415] (-) TimerEvent: {}
+[34.549147] (-) TimerEvent: {}
+[34.649959] (-) TimerEvent: {}
+[34.750821] (-) TimerEvent: {}
+[34.851691] (-) TimerEvent: {}
+[34.952486] (-) TimerEvent: {}
+[35.053289] (-) TimerEvent: {}
+[35.154111] (-) TimerEvent: {}
+[35.254929] (-) TimerEvent: {}
+[35.355803] (-) TimerEvent: {}
+[35.456536] (-) TimerEvent: {}
+[35.557332] (-) TimerEvent: {}
+[35.658116] (-) TimerEvent: {}
+[35.758876] (-) TimerEvent: {}
+[35.859750] (-) TimerEvent: {}
+[35.960539] (-) TimerEvent: {}
+[36.061332] (-) TimerEvent: {}
+[36.162096] (-) TimerEvent: {}
+[36.262945] (-) TimerEvent: {}
+[36.363835] (-) TimerEvent: {}
+[36.464622] (-) TimerEvent: {}
+[36.565460] (-) TimerEvent: {}
+[36.666307] (-) TimerEvent: {}
+[36.770898] (-) TimerEvent: {}
+[36.871791] (-) TimerEvent: {}
+[36.972572] (-) TimerEvent: {}
+[37.073388] (-) TimerEvent: {}
+[37.174200] (-) TimerEvent: {}
+[37.274990] (-) TimerEvent: {}
+[37.375841] (-) TimerEvent: {}
+[37.476668] (-) TimerEvent: {}
+[37.577455] (-) TimerEvent: {}
+[37.678252] (-) TimerEvent: {}
+[37.779091] (-) TimerEvent: {}
+[37.879957] (-) TimerEvent: {}
+[37.980736] (-) TimerEvent: {}
+[38.081519] (-) TimerEvent: {}
+[38.182311] (-) TimerEvent: {}
+[38.283129] (-) TimerEvent: {}
+[38.383974] (-) TimerEvent: {}
+[38.484744] (-) TimerEvent: {}
+[38.585540] (-) TimerEvent: {}
+[38.686343] (-) TimerEvent: {}
+[38.787145] (-) TimerEvent: {}
+[38.887995] (-) TimerEvent: {}
+[38.988805] (-) TimerEvent: {}
+[39.089599] (-) TimerEvent: {}
+[39.190402] (-) TimerEvent: {}
+[39.291203] (-) TimerEvent: {}
+[39.391958] (-) TimerEvent: {}
+[39.492696] (-) TimerEvent: {}
+[39.593513] (-) TimerEvent: {}
+[39.694261] (-) TimerEvent: {}
+[39.795115] (-) TimerEvent: {}
+[39.895958] (-) TimerEvent: {}
+[39.996717] (-) TimerEvent: {}
+[40.097522] (-) TimerEvent: {}
+[40.198270] (-) TimerEvent: {}
+[40.299009] (-) TimerEvent: {}
+[40.399865] (-) TimerEvent: {}
+[40.500649] (-) TimerEvent: {}
+[40.601372] (-) TimerEvent: {}
+[40.702112] (-) TimerEvent: {}
+[40.802899] (-) TimerEvent: {}
+[40.903747] (-) TimerEvent: {}
+[41.004526] (-) TimerEvent: {}
+[41.105360] (-) TimerEvent: {}
+[41.206170] (-) TimerEvent: {}
+[41.306958] (-) TimerEvent: {}
+[41.407793] (-) TimerEvent: {}
+[41.508572] (-) TimerEvent: {}
+[41.609332] (-) TimerEvent: {}
+[41.710109] (-) TimerEvent: {}
+[41.810907] (-) TimerEvent: {}
+[41.911740] (-) TimerEvent: {}
+[42.012512] (-) TimerEvent: {}
+[42.113285] (-) TimerEvent: {}
+[42.214075] (-) TimerEvent: {}
+[42.314852] (-) TimerEvent: {}
+[42.415708] (-) TimerEvent: {}
+[42.516471] (-) TimerEvent: {}
+[42.617238] (-) TimerEvent: {}
+[42.717982] (-) TimerEvent: {}
+[42.800912] (gscam) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX shared library libgscam.so\x1b[0m\n'}
+[42.818207] (-) TimerEvent: {}
+[42.918969] (-) TimerEvent: {}
+[43.019810] (-) TimerEvent: {}
+[43.120654] (-) TimerEvent: {}
+[43.221439] (-) TimerEvent: {}
+[43.322276] (-) TimerEvent: {}
+[43.423052] (-) TimerEvent: {}
+[43.524060] (-) TimerEvent: {}
+[43.624983] (-) TimerEvent: {}
+[43.725756] (-) TimerEvent: {}
+[43.826605] (-) TimerEvent: {}
+[43.927469] (-) TimerEvent: {}
+[44.028227] (-) TimerEvent: {}
+[44.129014] (-) TimerEvent: {}
+[44.229835] (-) TimerEvent: {}
+[44.273779] (gscam) StdoutLine: {'line': b'[ 80%] Built target gscam\n'}
+[44.304276] (gscam) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/smoke_test.dir/test/smoke_test.cpp.o\x1b[0m\n'}
+[44.330093] (-) TimerEvent: {}
+[44.430861] (-) TimerEvent: {}
+[44.531650] (-) TimerEvent: {}
+[44.632403] (-) TimerEvent: {}
+[44.733154] (-) TimerEvent: {}
+[44.833919] (-) TimerEvent: {}
+[44.934692] (-) TimerEvent: {}
+[45.035533] (-) TimerEvent: {}
+[45.136278] (-) TimerEvent: {}
+[45.237037] (-) TimerEvent: {}
+[45.337791] (-) TimerEvent: {}
+[45.438553] (-) TimerEvent: {}
+[45.539357] (-) TimerEvent: {}
+[45.640142] (-) TimerEvent: {}
+[45.740916] (-) TimerEvent: {}
+[45.841713] (-) TimerEvent: {}
+[45.942522] (-) TimerEvent: {}
+[46.043378] (-) TimerEvent: {}
+[46.144178] (-) TimerEvent: {}
+[46.244972] (-) TimerEvent: {}
+[46.345764] (-) TimerEvent: {}
+[46.446568] (-) TimerEvent: {}
+[46.547466] (-) TimerEvent: {}
+[46.648240] (-) TimerEvent: {}
+[46.749025] (-) TimerEvent: {}
+[46.849835] (-) TimerEvent: {}
+[46.950656] (-) TimerEvent: {}
+[47.051456] (-) TimerEvent: {}
+[47.152243] (-) TimerEvent: {}
+[47.253062] (-) TimerEvent: {}
+[47.353868] (-) TimerEvent: {}
+[47.454671] (-) TimerEvent: {}
+[47.555508] (-) TimerEvent: {}
+[47.656820] (-) TimerEvent: {}
+[47.757615] (-) TimerEvent: {}
+[47.858410] (-) TimerEvent: {}
+[47.959224] (-) TimerEvent: {}
+[48.060033] (-) TimerEvent: {}
+[48.160838] (-) TimerEvent: {}
+[48.261645] (-) TimerEvent: {}
+[48.362452] (-) TimerEvent: {}
+[48.463261] (-) TimerEvent: {}
+[48.564125] (-) TimerEvent: {}
+[48.664919] (-) TimerEvent: {}
+[48.765732] (-) TimerEvent: {}
+[48.866562] (-) TimerEvent: {}
+[48.967413] (-) TimerEvent: {}
+[49.068170] (-) TimerEvent: {}
+[49.169154] (-) TimerEvent: {}
+[49.269962] (-) TimerEvent: {}
+[49.370768] (-) TimerEvent: {}
+[49.471519] (-) TimerEvent: {}
+[49.572326] (-) TimerEvent: {}
+[49.673345] (-) TimerEvent: {}
+[49.774182] (-) TimerEvent: {}
+[49.874991] (-) TimerEvent: {}
+[49.975900] (-) TimerEvent: {}
+[50.076654] (-) TimerEvent: {}
+[50.177490] (-) TimerEvent: {}
+[50.278278] (-) TimerEvent: {}
+[50.379078] (-) TimerEvent: {}
+[50.479876] (-) TimerEvent: {}
+[50.580720] (-) TimerEvent: {}
+[50.681498] (-) TimerEvent: {}
+[50.782371] (-) TimerEvent: {}
+[50.883176] (-) TimerEvent: {}
+[50.984048] (-) TimerEvent: {}
+[51.084835] (-) TimerEvent: {}
+[51.185589] (-) TimerEvent: {}
+[51.286414] (-) TimerEvent: {}
+[51.387207] (-) TimerEvent: {}
+[51.488058] (-) TimerEvent: {}
+[51.588883] (-) TimerEvent: {}
+[51.689734] (-) TimerEvent: {}
+[51.790529] (-) TimerEvent: {}
+[51.891643] (-) TimerEvent: {}
+[51.992453] (-) TimerEvent: {}
+[52.093257] (-) TimerEvent: {}
+[52.194052] (-) TimerEvent: {}
+[52.294864] (-) TimerEvent: {}
+[52.395740] (-) TimerEvent: {}
+[52.496539] (-) TimerEvent: {}
+[52.597331] (-) TimerEvent: {}
+[52.698104] (-) TimerEvent: {}
+[52.798906] (-) TimerEvent: {}
+[52.899814] (-) TimerEvent: {}
+[53.000610] (-) TimerEvent: {}
+[53.101333] (-) TimerEvent: {}
+[53.202164] (-) TimerEvent: {}
+[53.302952] (-) TimerEvent: {}
+[53.403820] (-) TimerEvent: {}
+[53.504615] (-) TimerEvent: {}
+[53.605430] (-) TimerEvent: {}
+[53.706236] (-) TimerEvent: {}
+[53.807023] (-) TimerEvent: {}
+[53.907877] (-) TimerEvent: {}
+[54.008666] (-) TimerEvent: {}
+[54.109485] (-) TimerEvent: {}
+[54.210277] (-) TimerEvent: {}
+[54.311071] (-) TimerEvent: {}
+[54.412103] (-) TimerEvent: {}
+[54.512896] (-) TimerEvent: {}
+[54.613769] (-) TimerEvent: {}
+[54.714557] (-) TimerEvent: {}
+[54.815394] (-) TimerEvent: {}
+[54.916256] (-) TimerEvent: {}
+[55.017061] (-) TimerEvent: {}
+[55.117871] (-) TimerEvent: {}
+[55.218677] (-) TimerEvent: {}
+[55.319477] (-) TimerEvent: {}
+[55.420193] (-) TimerEvent: {}
+[55.520986] (-) TimerEvent: {}
+[55.621813] (-) TimerEvent: {}
+[55.722687] (-) TimerEvent: {}
+[55.823561] (-) TimerEvent: {}
+[55.924407] (-) TimerEvent: {}
+[56.025209] (-) TimerEvent: {}
+[56.126008] (-) TimerEvent: {}
+[56.226749] (-) TimerEvent: {}
+[56.327480] (-) TimerEvent: {}
+[56.428218] (-) TimerEvent: {}
+[56.528951] (-) TimerEvent: {}
+[56.629670] (-) TimerEvent: {}
+[56.730388] (-) TimerEvent: {}
+[56.831186] (-) TimerEvent: {}
+[56.932040] (-) TimerEvent: {}
+[57.032832] (-) TimerEvent: {}
+[57.133619] (-) TimerEvent: {}
+[57.234407] (-) TimerEvent: {}
+[57.336168] (-) TimerEvent: {}
+[57.436953] (-) TimerEvent: {}
+[57.537761] (-) TimerEvent: {}
+[57.638560] (-) TimerEvent: {}
+[57.739404] (-) TimerEvent: {}
+[57.840198] (-) TimerEvent: {}
+[57.940996] (-) TimerEvent: {}
+[58.041797] (-) TimerEvent: {}
+[58.142590] (-) TimerEvent: {}
+[58.243435] (-) TimerEvent: {}
+[58.344152] (-) TimerEvent: {}
+[58.444944] (-) TimerEvent: {}
+[58.545728] (-) TimerEvent: {}
+[58.646481] (-) TimerEvent: {}
+[58.747274] (-) TimerEvent: {}
+[58.848104] (-) TimerEvent: {}
+[58.948905] (-) TimerEvent: {}
+[59.049697] (-) TimerEvent: {}
+[59.150434] (-) TimerEvent: {}
+[59.251239] (-) TimerEvent: {}
+[59.352097] (-) TimerEvent: {}
+[59.452898] (-) TimerEvent: {}
+[59.553709] (-) TimerEvent: {}
+[59.654504] (-) TimerEvent: {}
+[59.755366] (-) TimerEvent: {}
+[59.856107] (-) TimerEvent: {}
+[59.956938] (-) TimerEvent: {}
+[60.057748] (-) TimerEvent: {}
+[60.158547] (-) TimerEvent: {}
+[60.259419] (-) TimerEvent: {}
+[60.360220] (-) TimerEvent: {}
+[60.461023] (-) TimerEvent: {}
+[60.561835] (-) TimerEvent: {}
+[60.662633] (-) TimerEvent: {}
+[60.763443] (-) TimerEvent: {}
+[60.864250] (-) TimerEvent: {}
+[60.965091] (-) TimerEvent: {}
+[61.065894] (-) TimerEvent: {}
+[61.166711] (-) TimerEvent: {}
+[61.267552] (-) TimerEvent: {}
+[61.368401] (-) TimerEvent: {}
+[61.469197] (-) TimerEvent: {}
+[61.570001] (-) TimerEvent: {}
+[61.670798] (-) TimerEvent: {}
+[61.771655] (-) TimerEvent: {}
+[61.872384] (-) TimerEvent: {}
+[61.973124] (-) TimerEvent: {}
+[62.073925] (-) TimerEvent: {}
+[62.174717] (-) TimerEvent: {}
+[62.275513] (-) TimerEvent: {}
+[62.376276] (-) TimerEvent: {}
+[62.477060] (-) TimerEvent: {}
+[62.577878] (-) TimerEvent: {}
+[62.678655] (-) TimerEvent: {}
+[62.779452] (-) TimerEvent: {}
+[62.880264] (-) TimerEvent: {}
+[62.981073] (-) TimerEvent: {}
+[63.081886] (-) TimerEvent: {}
+[63.182733] (-) TimerEvent: {}
+[63.283522] (-) TimerEvent: {}
+[63.384382] (-) TimerEvent: {}
+[63.485183] (-) TimerEvent: {}
+[63.586009] (-) TimerEvent: {}
+[63.686802] (-) TimerEvent: {}
+[63.787681] (-) TimerEvent: {}
+[63.888420] (-) TimerEvent: {}
+[63.989193] (-) TimerEvent: {}
+[64.089991] (-) TimerEvent: {}
+[64.190804] (-) TimerEvent: {}
+[64.291674] (-) TimerEvent: {}
+[64.392463] (-) TimerEvent: {}
+[64.493300] (-) TimerEvent: {}
+[64.594108] (-) TimerEvent: {}
+[64.694904] (-) TimerEvent: {}
+[64.795737] (-) TimerEvent: {}
+[64.896539] (-) TimerEvent: {}
+[64.997346] (-) TimerEvent: {}
+[65.098143] (-) TimerEvent: {}
+[65.198943] (-) TimerEvent: {}
+[65.299798] (-) TimerEvent: {}
+[65.400598] (-) TimerEvent: {}
+[65.501398] (-) TimerEvent: {}
+[65.602206] (-) TimerEvent: {}
+[65.703028] (-) TimerEvent: {}
+[65.803906] (-) TimerEvent: {}
+[65.904711] (-) TimerEvent: {}
+[66.005501] (-) TimerEvent: {}
+[66.106331] (-) TimerEvent: {}
+[66.207149] (-) TimerEvent: {}
+[66.308003] (-) TimerEvent: {}
+[66.408806] (-) TimerEvent: {}
+[66.510385] (-) TimerEvent: {}
+[66.611189] (-) TimerEvent: {}
+[66.712061] (-) TimerEvent: {}
+[66.812848] (-) TimerEvent: {}
+[66.913640] (-) TimerEvent: {}
+[67.014437] (-) TimerEvent: {}
+[67.115243] (-) TimerEvent: {}
+[67.216171] (-) TimerEvent: {}
+[67.316990] (-) TimerEvent: {}
+[67.417806] (-) TimerEvent: {}
+[67.518610] (-) TimerEvent: {}
+[67.619457] (-) TimerEvent: {}
+[67.720237] (-) TimerEvent: {}
+[67.821037] (-) TimerEvent: {}
+[67.921856] (-) TimerEvent: {}
+[68.022616] (-) TimerEvent: {}
+[68.123461] (-) TimerEvent: {}
+[68.224264] (-) TimerEvent: {}
+[68.325086] (-) TimerEvent: {}
+[68.425939] (-) TimerEvent: {}
+[68.526689] (-) TimerEvent: {}
+[68.627486] (-) TimerEvent: {}
+[68.728312] (-) TimerEvent: {}
+[68.829087] (-) TimerEvent: {}
+[68.929878] (-) TimerEvent: {}
+[69.030682] (-) TimerEvent: {}
+[69.131459] (-) TimerEvent: {}
+[69.232238] (-) TimerEvent: {}
+[69.333058] (-) TimerEvent: {}
+[69.434078] (-) TimerEvent: {}
+[69.534864] (-) TimerEvent: {}
+[69.635768] (-) TimerEvent: {}
+[69.736540] (-) TimerEvent: {}
+[69.837322] (-) TimerEvent: {}
+[69.938110] (-) TimerEvent: {}
+[70.038969] (-) TimerEvent: {}
+[70.139825] (-) TimerEvent: {}
+[70.240545] (-) TimerEvent: {}
+[70.341332] (-) TimerEvent: {}
+[70.442063] (-) TimerEvent: {}
+[70.542926] (-) TimerEvent: {}
+[70.643832] (-) TimerEvent: {}
+[70.744616] (-) TimerEvent: {}
+[70.845330] (-) TimerEvent: {}
+[70.946122] (-) TimerEvent: {}
+[71.046934] (-) TimerEvent: {}
+[71.147771] (-) TimerEvent: {}
+[71.248557] (-) TimerEvent: {}
+[71.349333] (-) TimerEvent: {}
+[71.450087] (-) TimerEvent: {}
+[71.550874] (-) TimerEvent: {}
+[71.651812] (-) TimerEvent: {}
+[71.752585] (-) TimerEvent: {}
+[71.853372] (-) TimerEvent: {}
+[71.954128] (-) TimerEvent: {}
+[72.054870] (-) TimerEvent: {}
+[72.155942] (-) TimerEvent: {}
+[72.256736] (-) TimerEvent: {}
+[72.357463] (-) TimerEvent: {}
+[72.458247] (-) TimerEvent: {}
+[72.559033] (-) TimerEvent: {}
+[72.659935] (-) TimerEvent: {}
+[72.760715] (-) TimerEvent: {}
+[72.861544] (-) TimerEvent: {}
+[72.962387] (-) TimerEvent: {}
+[73.063234] (-) TimerEvent: {}
+[73.164010] (-) TimerEvent: {}
+[73.264787] (-) TimerEvent: {}
+[73.365505] (-) TimerEvent: {}
+[73.466327] (-) TimerEvent: {}
+[73.567129] (-) TimerEvent: {}
+[73.667993] (-) TimerEvent: {}
+[73.768768] (-) TimerEvent: {}
+[73.869548] (-) TimerEvent: {}
+[73.970324] (-) TimerEvent: {}
+[74.071112] (-) TimerEvent: {}
+[74.171971] (-) TimerEvent: {}
+[74.272673] (-) TimerEvent: {}
+[74.373458] (-) TimerEvent: {}
+[74.474242] (-) TimerEvent: {}
+[74.575019] (-) TimerEvent: {}
+[74.675875] (-) TimerEvent: {}
+[74.776628] (-) TimerEvent: {}
+[74.877418] (-) TimerEvent: {}
+[74.978206] (-) TimerEvent: {}
+[75.079008] (-) TimerEvent: {}
+[75.179884] (-) TimerEvent: {}
+[75.280685] (-) TimerEvent: {}
+[75.381461] (-) TimerEvent: {}
+[75.482244] (-) TimerEvent: {}
+[75.583058] (-) TimerEvent: {}
+[75.683954] (-) TimerEvent: {}
+[75.784736] (-) TimerEvent: {}
+[75.885529] (-) TimerEvent: {}
+[75.986309] (-) TimerEvent: {}
+[76.087112] (-) TimerEvent: {}
+[76.188036] (-) TimerEvent: {}
+[76.288833] (-) TimerEvent: {}
+[76.389613] (-) TimerEvent: {}
+[76.490391] (-) TimerEvent: {}
+[76.591233] (-) TimerEvent: {}
+[76.692083] (-) TimerEvent: {}
+[76.792798] (-) TimerEvent: {}
+[76.893503] (-) TimerEvent: {}
+[76.994278] (-) TimerEvent: {}
+[77.094998] (-) TimerEvent: {}
+[77.195768] (-) TimerEvent: {}
+[77.296548] (-) TimerEvent: {}
+[77.397327] (-) TimerEvent: {}
+[77.498137] (-) TimerEvent: {}
+[77.598857] (-) TimerEvent: {}
+[77.699686] (-) TimerEvent: {}
+[77.800410] (-) TimerEvent: {}
+[77.901187] (-) TimerEvent: {}
+[78.001900] (-) TimerEvent: {}
+[78.102669] (-) TimerEvent: {}
+[78.203438] (-) TimerEvent: {}
+[78.304158] (-) TimerEvent: {}
+[78.404880] (-) TimerEvent: {}
+[78.505597] (-) TimerEvent: {}
+[78.606406] (-) TimerEvent: {}
+[78.707185] (-) TimerEvent: {}
+[78.808094] (-) TimerEvent: {}
+[78.908937] (-) TimerEvent: {}
+[79.009795] (-) TimerEvent: {}
+[79.110690] (-) TimerEvent: {}
+[79.211531] (-) TimerEvent: {}
+[79.312378] (-) TimerEvent: {}
+[79.356969] (gscam) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable smoke_test\x1b[0m\n'}
+[79.412617] (-) TimerEvent: {}
+[79.513417] (-) TimerEvent: {}
+[79.614225] (-) TimerEvent: {}
+[79.715080] (-) TimerEvent: {}
+[79.816084] (-) TimerEvent: {}
+[79.917019] (-) TimerEvent: {}
+[80.017947] (-) TimerEvent: {}
+[80.118779] (-) TimerEvent: {}
+[80.219713] (-) TimerEvent: {}
+[80.320572] (-) TimerEvent: {}
+[80.421453] (-) TimerEvent: {}
+[80.522304] (-) TimerEvent: {}
+[80.623143] (-) TimerEvent: {}
+[80.724061] (-) TimerEvent: {}
+[80.824869] (-) TimerEvent: {}
+[80.925648] (-) TimerEvent: {}
+[81.026455] (-) TimerEvent: {}
+[81.127346] (-) TimerEvent: {}
+[81.228186] (-) TimerEvent: {}
+[81.329011] (-) TimerEvent: {}
+[81.429766] (-) TimerEvent: {}
+[81.530641] (-) TimerEvent: {}
+[81.631475] (-) TimerEvent: {}
+[81.732294] (-) TimerEvent: {}
+[81.782947] (gscam) StdoutLine: {'line': b'[100%] Built target smoke_test\n'}
+[81.814211] (gscam) CommandEnded: {'returncode': 0}
+[81.832570] (-) TimerEvent: {}
+[81.933479] (-) TimerEvent: {}
+[82.034185] (-) TimerEvent: {}
+[82.074680] (gscam) JobProgress: {'identifier': 'gscam', 'progress': 'install'}
+[82.134443] (-) TimerEvent: {}
+[82.235435] (-) TimerEvent: {}
+[82.250949] (gscam) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/jetbot/ece417/ws/build/gscam'], 'cwd': '/home/jetbot/ece417/ws/build/gscam', 'env': OrderedDict([('PYTHONIOENCODING', 'utf-8'), ('HOSTNAME', 'nano-4gb-jp45'), ('ROS_PACKAGE_PATH', '/ros_deep_learning/install/ros_deep_learning/share'), ('LD_LIBRARY_PATH', '/opt/ros/humble/install/lib:/usr/local/cuda/lib64:/usr/local/cuda-10.2/targets/aarch64-linux/lib:'), ('SHLVL', '1'), ('OLDPWD', '/home/jetbot/ece417'), ('CYCLONEDDS_URI', 'file:///home/jetbot/ece417/cyclonedds.xml'), ('HOME', '/root'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/home/jetbot/ece417/ws/install:/ros_deep_learning/install:/opt/ros/humble/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('PKG_CONFIG_PATH', '/ros_deep_learning/install/ros_deep_learning/lib/aarch64-linux-gnu/pkgconfig:/ros_deep_learning/install/ros_deep_learning/lib/pkgconfig:/opt/ros/humble/install/lib/aarch64-linux-gnu/pkgconfig:/opt/ros/humble/install/lib/pkgconfig'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/install/bin:/usr/local/cuda/bin:/usr/local/cuda-10.2/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'en_US.UTF-8'), ('LD_PRELOAD', '/usr/lib/aarch64-linux-gnu/libgomp.so.1'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.Z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_ROOT', '/opt/ros/humble'), ('AMENT_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('PWD', '/home/jetbot/ece417/ws/build/gscam'), ('PYTHONPATH', '/home/jetbot/ece417/ws/install/py_pubsub/lib/python3.6/site-packages:/home/jetbot/ece417/ws/build/jetbot_ros:/home/jetbot/ece417/ws/install/jetbot_ros/lib/python3.6/site-packages:/opt/ros/humble/install/lib/python3.6/site-packages'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/jetbot/ece417/ws/install/py_pubsub:/home/jetbot/ece417/ws/install/jetbot_ros:/ros_deep_learning/install/ros_deep_learning:/opt/ros/humble/install')]), 'shell': False}
+[82.335720] (-) TimerEvent: {}
+[82.400705] (gscam) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[82.402299] (gscam) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[82.403546] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/lib/gscam/gscam_node\n'}
+[82.412227] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/library_path.sh\n'}
+[82.420524] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/library_path.dsv\n'}
+[82.429086] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/ament_index/resource_index/package_run_dependencies/gscam\n'}
+[82.435936] (-) TimerEvent: {}
+[82.437753] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/ament_index/resource_index/parent_prefix_path/gscam\n'}
+[82.446456] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/ament_prefix_path.sh\n'}
+[82.455522] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/ament_prefix_path.dsv\n'}
+[82.463829] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/path.sh\n'}
+[82.472212] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/environment/path.dsv\n'}
+[82.481388] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/local_setup.bash\n'}
+[82.489754] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/local_setup.sh\n'}
+[82.498384] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/local_setup.zsh\n'}
+[82.507052] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/local_setup.dsv\n'}
+[82.515409] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/package.dsv\n'}
+[82.524050] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/ament_index/resource_index/packages/gscam\n'}
+[82.532606] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/ament_index/resource_index/rclcpp_components/gscam\n'}
+[82.536088] (-) TimerEvent: {}
+[82.541624] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[82.549825] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[82.558444] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[82.567358] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[82.576678] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/gscamConfig.cmake\n'}
+[82.585397] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/gscamConfig-version.cmake\n'}
+[82.593870] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/package.xml\n'}
+[82.603141] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/component_pipeline_launch.py\n'}
+[82.611119] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/decklink.launch.xml\n'}
+[82.619024] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/minoru.launch.xml\n'}
+[82.626946] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/osx.launch.xml\n'}
+[82.635221] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/uncalibrated_parameters.ini\n'}
+[82.636207] (-) TimerEvent: {}
+[82.643611] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/v4l.launch.xml\n'}
+[82.652440] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/v4ljpeg.launch.xml\n'}
+[82.660528] (gscam) StdoutLine: {'line': b'-- Symlinking: /home/jetbot/ece417/ws/install/gscam/share/gscam/examples/videofile.launch.xml\n'}
+[82.668658] (gscam) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/export_gscamExport.cmake\n'}
+[82.669555] (gscam) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/gscam/share/gscam/cmake/export_gscamExport-noconfig.cmake\n'}
+[82.670223] (gscam) StdoutLine: {'line': b'-- Installing: /home/jetbot/ece417/ws/install/gscam/lib/libgscam.so\n'}
+[82.679557] (gscam) StdoutLine: {'line': b'-- Set runtime path of "/home/jetbot/ece417/ws/install/gscam/lib/libgscam.so" to ""\n'}
+[82.702729] (gscam) CommandEnded: {'returncode': 0}
+[82.741460] (-) TimerEvent: {}
+[82.847404] (-) TimerEvent: {}
+[82.948156] (-) TimerEvent: {}
+[83.049084] (-) TimerEvent: {}
+[83.149846] (-) TimerEvent: {}
+[83.256407] (-) TimerEvent: {}
+[83.362295] (-) TimerEvent: {}
+[83.395885] (gscam) JobEnded: {'identifier': 'gscam', 'rc': 0}
+[83.400815] (-) EventReactorShutdown: {}
